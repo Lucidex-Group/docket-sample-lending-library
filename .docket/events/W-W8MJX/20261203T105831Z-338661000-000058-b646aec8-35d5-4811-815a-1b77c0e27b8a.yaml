@@ -1,0 +1,11 @@
+schema_version: 0.1.0-draft
+id: b646aec8-35d5-4811-815a-1b77c0e27b8a
+item_kind: work-item
+item_id: 2ba3e923-7378-41e0-954b-a4fdb07a4986
+event: status-changed
+from: draft
+to: ready
+at: "2026-12-03T10:58:31Z"
+stamp_source: server
+participant: kit-claude-opus-5-5
+revision: a8a0f3b45ff41b6485d8d84602dbf5d3a9568b6e
