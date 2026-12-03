@@ -1,0 +1,11 @@
+schema_version: 0.1.0-draft
+id: edf7a78b-5f5a-4451-9ed3-086a37dd955a
+item_kind: work-item
+item_id: d26abe4e-332f-44ee-9434-5c8dfeac2e3b
+event: attempt-started
+at: "2026-12-03T10:58:27Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+attempt_id: 1ebe7837-b1d8-4568-8ae3-7fdb210dbecf
+revision: a8fe2c3798350f848c8d11509ed1090b3bd21d59
+follows: first-work
