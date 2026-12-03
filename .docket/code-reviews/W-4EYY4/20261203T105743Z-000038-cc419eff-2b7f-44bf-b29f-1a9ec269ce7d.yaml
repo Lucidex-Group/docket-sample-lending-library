@@ -1,0 +1,22 @@
+schema_version: 0.1.0-draft
+id: cc419eff-2b7f-44bf-b29f-1a9ec269ce7d
+work_item_id: 12949085-e423-4688-9fe5-f039aa1e2353
+reviewer: codex
+reviewer_model: gpt-5-codex
+revision: fe3ee1cdeff63222e3f5e259e163f50db73880a1
+base: docket-record
+decision: accept
+findings:
+- number: 1
+  severity: note
+  file: library/library.go
+  line: 36
+  text: OnLoan walks every loan to count one member's books; a count kept per member would not grow with the library.
+answers:
+- finding: 1
+  done: rejected
+  reason: The library holds a few thousand loans at most; a kept count is a second record to keep right, for no time a member would notice.
+reported_at: "2026-12-03T10:57:43Z"
+reported_by: wren-claude-opus-5-5
+after_event: ac359b84-9140-43f5-90f2-86a5d44f669f
+source: Stated by the agent that reported it. The tracker read no code and made no review, and has not checked the commits named.
