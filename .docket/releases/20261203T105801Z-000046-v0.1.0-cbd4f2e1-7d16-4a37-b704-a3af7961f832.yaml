@@ -1,0 +1,37 @@
+schema_version: 0.1.0-draft
+id: cbd4f2e1-7d16-4a37-b704-a3af7961f832
+version: 0.1.0
+date: "2026-12-03"
+branch: main
+commit: a77cc4ca58480093fda1d1255b685ed717eddd90
+committed_at: "2026-12-03T10:58:00Z"
+pull_request:
+  number: 5
+  url: https://git.example.com/lending-library/pull/5
+pull_request_confirmed: true
+promoted_from: stage
+promotion_confirmed: true
+tags:
+- name: v0.1.0-pr5-2026-12-03
+  found: true
+- name: v0.1.0
+  found: true
+work_items:
+- id: 12949085-e423-4688-9fe5-f039aa1e2353
+  code: W-4EYY4
+  branch: feature/w-4eyy4-borrowing-at-the-desk
+  merge: 40e8f7e28c3936035746309f65ef931c65d4db13
+  pull_request:
+    number: 3
+    url: https://git.example.com/lending-library/pull/3
+qa:
+  revision: bc22da62e46c750760c9ccadcdf0610a5ef97419
+  run: a3d8bd05-e585-4698-8f02-2c2207459e31
+verified: Both scenarios of borrowing at the desk were verified by their tests on stage, after the whole suite passed there.
+notes:
+- "The first release: members can borrow at the desk."
+- "It also brings the setup for Docket: the connection, the mailmap and the skills for agents."
+accepted_by: sam-rivera
+reported_by: wren-claude-opus-5-5
+reported_at: "2026-12-03T10:58:01Z"
+provenance: "Read by the tracker from Git: that the commit is on the own line of main, the released branch, that it is a merge of two commits, and when it was made; for each work item named, the branch merged, the latest merge of it on the own line of what was promoted, after the commit the released branch was at before, and the pull request that merge's message names. That the commit is the merge that promoted stage was read from Git as well as from its title: stage holds the commit merged on its own line. Of its two tags, named from the version, the pull request's number and the date, 2 of 2 were found in this copy of the repository, on that commit; one not found may not have been made or not have been fetched, and the history reads the tags again each time it is shown. The pull request that promoted it was stated by the agent and is the one the commit's own message names on its Pull-request line. The commit QA tested was checked to be in what was released. Checked against the record: that the work items named, and the QA run, the QA report and the decision where they are named, exist. Stated by the agent and not checked: the version, the date, what was verified, the known faults, the notes and who accepted it. The time is when the release was reported to the tracker, stamped by its server."
