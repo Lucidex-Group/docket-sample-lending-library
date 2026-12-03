@@ -17,7 +17,7 @@ func (l *Library) Lend(member, title string) (*Loan, error) {
 		return nil, ErrNotOnShelf
 	}
 	delete(l.shelf, title)
-	loan := &Loan{Member: member, Title: title, Due: l.Today().UTC().AddDate(0, 0, LoanDays)}
+	loan := &Loan{Member: member, Title: title, Due: l.Today().AddDate(0, 0, LoanDays)}
 	l.loans[title] = loan
 	return loan, nil
 }
