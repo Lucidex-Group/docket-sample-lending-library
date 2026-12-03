@@ -1,0 +1,4 @@
+# Docket wrote this when it installed the skill. It says which build of Docket the skill came from, so that
+# `docket skills` can tell whether the skill has been changed since. It is not part of the skill.
+docket: v0.31.0
+contents: a2fee4dd33bbb1cc
