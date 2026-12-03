@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 5cd081ba-86c2-4b36-8de2-d79ccc0b2afc
+item_kind: work-item
+item_id: de813d69-f0c8-46a7-8421-0a5dbf1bc31c
+event: brief-given
+at: "2026-12-03T10:58:46Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 12bec43544b774520d8926481942686ad3a929c9
