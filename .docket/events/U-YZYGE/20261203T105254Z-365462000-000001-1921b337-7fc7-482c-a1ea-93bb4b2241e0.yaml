@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 1921b337-7fc7-482c-a1ea-93bb4b2241e0
+item_kind: use-case
+item_id: U-YZYGE
+event: written
+at: "2026-12-03T10:52:54Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 3f503cf5e1be98e9a48eeac040b05efe3fd382be

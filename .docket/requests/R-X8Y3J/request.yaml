@@ -1,0 +1,19 @@
+schema_version: 0.1.0-draft
+id: 60381eb3-6247-40fd-9426-e4a19f39aa7c
+code: R-X8Y3J
+made_by: sam-rivera
+made_by_kind: person
+filed_by: wren-claude-opus-5-5
+through: call
+made_at: "2026-12-03T10:53:09.202579Z"
+note: Said by Sam Rivera at the planning meeting.
+state: settled
+outcome: became
+work_items:
+- W-JCSYF
+settled_by: wren-claude-opus-5-5
+settled_at: "2026-12-03T10:53:14.99868Z"
+history:
+- what: settled
+  by: wren-claude-opus-5-5
+  at: "2026-12-03T10:53:14.99868Z"

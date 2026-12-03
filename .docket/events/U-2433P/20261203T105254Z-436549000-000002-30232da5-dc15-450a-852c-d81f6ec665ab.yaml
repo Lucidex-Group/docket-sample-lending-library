@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 30232da5-dc15-450a-852c-d81f6ec665ab
+item_kind: use-case
+item_id: U-2433P
+event: written
+at: "2026-12-03T10:52:54Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 3f503cf5e1be98e9a48eeac040b05efe3fd382be
