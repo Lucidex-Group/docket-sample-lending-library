@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 30c5bdfa-badc-4420-b824-3addfd62d0df
+item_kind: story
+item_id: S-82P5U
+event: written
+at: "2026-12-03T10:52:55Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 94b57f2edd6b737de11a4ce59d0b2ee11d79c478

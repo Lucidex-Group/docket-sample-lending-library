@@ -1,0 +1,10 @@
+schema_version: 0.1.0-draft
+id: 502b3abc-0139-4ab3-a1a6-8156297041e6
+item_kind: work-item
+item_id: de813d69-f0c8-46a7-8421-0a5dbf1bc31c
+event: depends-on-set
+to: fd3aea61-ed02-4acb-9caa-1ddf83c0b5ef
+at: "2026-12-03T10:53:08Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 6862355c573d157c6324bb1dec2b308439fc76c4

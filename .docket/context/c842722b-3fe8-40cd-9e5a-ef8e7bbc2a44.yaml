@@ -1,0 +1,16 @@
+schema_version: 0.1.0-draft
+id: 1991cda5-02d5-425a-8204-f6c14ce6b67f
+work_item_id: 12949085-e423-4688-9fe5-f039aa1e2353
+attempt_id: c842722b-3fe8-40cd-9e5a-ef8e7bbc2a44
+given_at: "2026-12-03T10:57:33Z"
+given_to: wren-claude-opus-5-5
+revision: 0b12054d8bc571b752bd008855b46edfdf1bd9b1
+documents:
+- path: features/borrowing.feature
+  kind: scenarios
+  role: designated
+  uncommitted: false
+- path: AGENTS.md
+  kind: agent instructions
+  role: designated
+  uncommitted: false
