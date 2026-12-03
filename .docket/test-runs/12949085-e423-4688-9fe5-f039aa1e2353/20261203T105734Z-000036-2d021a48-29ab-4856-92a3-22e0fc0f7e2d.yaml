@@ -1,0 +1,46 @@
+schema_version: 0.1.0-draft
+id: 2d021a48-29ab-4856-92a3-22e0fc0f7e2d
+work_item_id: 12949085-e423-4688-9fe5-f039aa1e2353
+kind: unit
+target: go test -count=1 -v ./...
+revision: 4eb4a935d52ccf792cc0a986fafb044c55b4b6fa
+results:
+  passed: 1
+  failed: 1
+  skipped: 0
+environment:
+  location: local
+run_by: wren-claude-opus-5-5
+started_at: "2026-12-03T10:57:34Z"
+provenance: "Results were counted by the tracker from the output of go test, saved to a file: each test function once, and not the cases inside it. A test is tied to a scenario of the work item where it is declared directly under a comment naming the scenario, in a test file tracked in the folder the run was made in, as the run of the whole suite ties it; a test that names a scenario only inside its body is tied to none. Where several tests so tied name a scenario, one that failed makes it failed, and otherwise one that was skipped makes it skipped. 2 scenarios of 2 had such a test. Tied by the comment above where the test is declared: borrowing-a-book-on-the-shelf by TestBorrowingABookOnTheShelf; borrowing-refused-at-the-limit by TestBorrowingRefusedAtTheLimit. How long it took was read by the tracker from the report file: the packages' times added together. A compressed copy of the report file, as it was read, is kept beside the run. The time is when the run was reported to the tracker, stamped by its server."
+output_ref: reports/borrowing-1.txt
+source: report
+branch: feature/w-4eyy4-borrowing-at-the-desk
+uncommitted_changes: false
+scenario_results:
+- scenario_id: borrowing-a-book-on-the-shelf
+  outcome: failed
+- scenario_id: borrowing-refused-at-the-limit
+  outcome: passed
+timing:
+  seconds: 0.16
+  source: report
+  parts:
+  - name: example.com/lending-library/library
+    seconds: 0.16
+    outcome: failed
+  parts_are: packages
+  seconds_from: the packages' times added together
+  tests_timed: 2
+  slowest:
+  - name: TestBorrowingABookOnTheShelf
+    seconds: 0.0
+  - name: TestBorrowingRefusedAtTheLimit
+    seconds: 0.0
+machine: Mac
+output:
+  copy: 20261203T105734Z-000036-2d021a48-29ab-4856-92a3-22e0fc0f7e2d.report.gz
+  form: go test
+  bytes: 297
+  compressed_bytes: 199
+  sha256: c229b58823218e3f1bae9671a2f181daa9e5b3dcd0d13f90e3a8b0665b147503

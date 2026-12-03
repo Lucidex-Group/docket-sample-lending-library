@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: ea25c21c-9116-4d18-9f46-67f3631753be
+item_kind: use-case
+item_id: U-U5AHT
+event: written
+at: "2026-12-03T10:52:54Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 3f503cf5e1be98e9a48eeac040b05efe3fd382be
