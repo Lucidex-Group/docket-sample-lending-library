@@ -2,6 +2,9 @@ schema_version: 0.1.0-draft
 adopted_at: "2026-12-03T10:52:27Z"
 adopted_with: v0.31.0
 adopted_by: wren-claude-opus-5-5
+changed_at: "2026-12-03T10:58:01Z"
+changed_with: v0.31.0
+changed_by: wren-claude-opus-5-5
 steps:
 - name: branches
   state: done
@@ -29,19 +32,19 @@ steps:
   at: "2026-12-03T10:52:27Z"
   by: wren-claude-opus-5-5
 - name: connection
-  state: not-done
-  note: Docket goes into .mcp.json on setup/adopt-docket, which reaches main with the first release.
-  at: "2026-12-03T10:52:27Z"
+  state: done
+  note: Docket is named in .mcp.json at http://127.0.0.1:8602/mcp, brought on setup/adopt-docket and released in 0.1.0.
+  at: "2026-12-03T10:58:01Z"
   by: wren-claude-opus-5-5
 - name: skills
-  state: not-done
-  note: The skills go into .claude/skills on setup/adopt-docket, which reaches main with the first release.
-  at: "2026-12-03T10:52:27Z"
+  state: done
+  note: The seven skills this build carries are in .claude/skills, brought on setup/adopt-docket and released in 0.1.0.
+  at: "2026-12-03T10:58:01Z"
   by: wren-claude-opus-5-5
 - name: mailmap
-  state: not-done
-  note: A .mailmap goes on setup/adopt-docket, which reaches main with the first release.
-  at: "2026-12-03T10:52:27Z"
+  state: done
+  note: A .mailmap names Sam Rivera by one identity, brought on setup/adopt-docket and released in 0.1.0.
+  at: "2026-12-03T10:58:01Z"
   by: wren-claude-opus-5-5
 - name: branch-protection
   state: not-done
