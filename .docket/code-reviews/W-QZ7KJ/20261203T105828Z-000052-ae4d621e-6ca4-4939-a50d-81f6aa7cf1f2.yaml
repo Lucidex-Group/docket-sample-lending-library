@@ -1,0 +1,12 @@
+schema_version: 0.1.0-draft
+id: ae4d621e-6ca4-4939-a50d-81f6aa7cf1f2
+work_item_id: d26abe4e-332f-44ee-9434-5c8dfeac2e3b
+reviewer: codex
+reviewer_model: gpt-5-codex
+revision: d2ad9714a35d4a348b9dd51614b3db088a72f0d9
+base: docket-record
+decision: accept
+reported_at: "2026-12-03T10:58:28Z"
+reported_by: wren-claude-opus-5-5
+after_event: 402412a8-2048-466b-93c6-8a91be599818
+source: Stated by the agent that reported it. The tracker read no code and made no review, and has not checked the commits named.
