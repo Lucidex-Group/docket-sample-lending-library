@@ -1,0 +1,54 @@
+schema_version: 0.1.0-draft
+adopted_at: "2026-12-03T10:52:27Z"
+adopted_with: v0.31.0
+adopted_by: wren-claude-opus-5-5
+steps:
+- name: branches
+  state: done
+  note: development, stage and docket-record were made from main.
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+- name: record-folder
+  state: done
+  note: docket-record is checked out in the project folder, which Docket serves.
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+- name: commit-hook
+  state: done
+  note: The hook Docket carries is installed as pre-commit in this clone.
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+- name: agent-instructions
+  state: done
+  note: AGENTS.md holds the section Docket carries, committed on docket-record.
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+- name: resolutions
+  state: done
+  note: Git reuses recorded conflict resolutions in this clone (rerere.enabled true).
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+- name: connection
+  state: not-done
+  note: Docket goes into .mcp.json on setup/adopt-docket, which reaches main with the first release.
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+- name: skills
+  state: not-done
+  note: The skills go into .claude/skills on setup/adopt-docket, which reaches main with the first release.
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+- name: mailmap
+  state: not-done
+  note: A .mailmap goes on setup/adopt-docket, which reaches main with the first release.
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+- name: branch-protection
+  state: not-done
+  note: The remote is a bare repository with no host to protect branches; Sam Rivera sets protection where the project is hosted.
+  at: "2026-12-03T10:52:27Z"
+  by: wren-claude-opus-5-5
+git:
+  rerere.enabled: "true"
+found:
+- "A new project: a README, the start of the library package on main, and no record, backlog or decisions of its own yet."
