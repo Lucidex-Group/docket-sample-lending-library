@@ -1,0 +1,10 @@
+schema_version: 0.1.0-draft
+id: eda0d132-f6cd-414f-bf8f-0f2125d25c29
+item_kind: story
+item_id: S-Q8NR4
+event: sized
+to: S
+at: "2026-12-03T10:53:07Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 6862355c573d157c6324bb1dec2b308439fc76c4

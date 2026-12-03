@@ -13,6 +13,7 @@ scenarios: "features/renewals.feature"
 scenario_ids:
   - "renewals-renewing-a-loan-before-it-is-due"
   - "renewals-refused-when-someone-is-waiting"
+size: "S"
 ---
 
 # Renewals

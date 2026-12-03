@@ -10,6 +10,7 @@ scenario_ids:
 origin: "stated"
 written_by: "wren-claude-opus-5-5"
 created: "2026-12-03"
+size: "S"
 ---
 
 # Reserve a book that is out
