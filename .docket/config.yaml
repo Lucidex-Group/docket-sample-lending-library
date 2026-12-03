@@ -1,0 +1,17 @@
+schema_version: "0.1.0-draft"
+project_id: "30962777-a6db-4eae-b8d2-c8587214266e"
+name: "Lending Library"
+port: 8602
+work_items_directory: "work-items"
+comments_directory: "comments"
+executions_directory: "executions"
+environments:
+  - id: "development"
+    name: "Development"
+    branch: "development"
+  - id: "stage"
+    name: "Stage"
+    branch: "stage"
+  - id: "released"
+    name: "Released"
+    branch: "main"
