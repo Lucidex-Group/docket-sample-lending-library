@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: e9e3ffbc-2aba-418e-b633-7909e9312e90
+version: 0.1.0
+planned_by: wren-claude-opus-5-5
+planned_at: "2026-12-03T10:57:58Z"
+items:
+- id: 12949085-e423-4688-9fe5-f039aa1e2353
+  code: W-4EYY4
+  placed_by: wren-claude-opus-5-5
+  placed_at: "2026-12-03T10:57:58Z"
+changes:
+- what: put
+  item: 12949085-e423-4688-9fe5-f039aa1e2353
+  by: wren-claude-opus-5-5
+  at: "2026-12-03T10:57:58Z"
+target:
+  worked_out_at: "2026-12-03T10:57:58Z"
+  unknown: Its items are all built, so nothing is left to work out a target for.
