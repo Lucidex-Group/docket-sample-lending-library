@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: c842722b-3fe8-40cd-9e5a-ef8e7bbc2a44
+work_item_id: 12949085-e423-4688-9fe5-f039aa1e2353
+story_id: borrow-a-book-on-the-shelf
+follows: first-work
+scope_revision: ac03266c4a90dcd30bf8f6986702661b06627ef8
+outcome: completed
+started_at: "2026-12-03T10:57:33Z"
+ended_at: "2026-12-03T10:58:00Z"
+actor: wren-claude-opus-5-5
+agent_configuration:
+  name: wren
+  model: claude-opus-5-5
+observations:
+  agent_duration_seconds: 27.0
+  tokens_unavailable_reason: A made-up sample project; no tokens were counted.
+provenance: Start and end were stamped by the tracker's server. Token counts, or the reason there are none, and the model name were stated by the agent.
+coverage_notes: Human effort and waiting were not observed.
