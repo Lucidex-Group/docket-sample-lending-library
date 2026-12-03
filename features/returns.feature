@@ -3,7 +3,6 @@ Feature: Returns
   @RET-01
   Rule: A returned book closes its loan
 
-    @wip
     @id-returns-returning-a-book-closes-the-loan
     Scenario: Returning a book closes its loan
       Given a member has "The Hobbit" on loan
@@ -14,7 +13,6 @@ Feature: Returns
   @RET-02
   Rule: A late return shows its fine
 
-    @wip
     @id-returns-a-late-return-shows-the-fine
     Scenario: A late return shows its fine
       Given a member has a book 4 days overdue

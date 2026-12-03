@@ -1,0 +1,65 @@
+schema_version: 0.1.0-draft
+id: cc7ae969-b55e-4d2b-ad42-136e136adb92
+kind: qa
+environment: stage
+branch: stage
+revision: 7645d845d143d7724677e12b41ad1eadba01f28d
+baseline: main
+baseline_revision: a77cc4ca58480093fda1d1255b685ed717eddd90
+work_items:
+- id: d26abe4e-332f-44ee-9434-5c8dfeac2e3b
+  code: W-QZ7KJ
+  branch: feature/w-qz7kj-reservations
+  merge: 7645d845d143d7724677e12b41ad1eadba01f28d
+run_by: wren-claude-opus-5-5
+reported_at: "2026-12-03T10:58:30Z"
+built_by_runner:
+- W-QZ7KJ
+commands:
+- command: go test -count=1 -v -run TestReserving ./library
+  outcome: passed
+  observed: Both tests of reservations passed on stage.
+  report: reports/qa-reservations.txt
+  results:
+    passed: 2
+    failed: 0
+    skipped: 0
+  results_source: report
+  timing:
+    seconds: 0.062
+    source: report
+    parts:
+    - name: example.com/lending-library/library
+      seconds: 0.062
+      outcome: passed
+    parts_are: packages
+    seconds_from: the packages' times added together
+    tests_timed: 2
+    slowest:
+    - name: TestReservingABookOnTheShelfIsRefused
+      seconds: 0.0
+    - name: TestReservingABookOutOnLoan
+      seconds: 0.0
+  machine: Mac
+  output:
+    copy: 20261203T105830Z-000056-7645d84-cc7ae969-b55e-4d2b-ad42-136e136adb92.c1.report.gz
+    form: go test
+    bytes: 241
+    compressed_bytes: 152
+    sha256: e4b2a2d18a97f9e0718a843d088f0c9cf2efbad64483c28aa11a43c3ef04f822
+scenarios:
+- scenario_id: borrowing-reserving-a-book-out-on-loan
+  outcome: verified
+  test: TestReservingABookOutOnLoan
+  text: "Scenario: Reserving a book that is out on loan\nGiven \"Dune\" is out on loan\nWhen a member reserves \"Dune\"\nThen the member is first in the queue for \"Dune\"\nAnd they are sent a message when it is returned"
+observations:
+- "The message to the first in the queue was read by hand: it names the book and says it is held at the desk."
+provenance: The environment's branch, the released branch and the commit the set is counted from, the work items of the set, the merges not placed and the work items that name no scenario were read by the tracker from Git, the project's setup and the record as it stood in the folder at the commit checked; whether the runner has an attempt on any of the set was read by the tracker from the record as it is now kept; the commit was checked against the folder. The released branch was read from the repository's own main; no remote's main is known to this repository. The scenarios the set's work items name, which of them are withdrawn and each scenario's words were read by the tracker from the record as it stood in the folder at the commit checked, and not from the record as it is now kept. The counts of 1 command of 1 were read by the tracker from report files written by the project's tooling. The commands, their outcomes, what was observed, any other counts, each scenario's outcome, test and note, and the observations were stated by the agent. How long the check took was stated by QA, as when it began and when it ended. Each command's time was read by the tracker from its report file where it named one that gives a time, and was otherwise stated by the agent or not given; the machine each ran on was stated by the agent. QA stated that it started from the run of the whole suite 447c83ca-e5fc-4f6f-aaa0-f2aa1d6e5830 and did not run the whole suite again; the tracker checked that that run is a run of the whole suite of the same environment and commit, neither withdrawn nor corrected, and cannot know what QA relied on. The time is when the run was reported to the tracker, stamped by its server.
+timing:
+  seconds: 0.0
+  source: stated
+  stated:
+    began: "2026-12-03T10:58:30Z"
+    ended: "2026-12-03T10:58:30Z"
+    seconds: 0.0
+suite_run: 447c83ca-e5fc-4f6f-aaa0-f2aa1d6e5830

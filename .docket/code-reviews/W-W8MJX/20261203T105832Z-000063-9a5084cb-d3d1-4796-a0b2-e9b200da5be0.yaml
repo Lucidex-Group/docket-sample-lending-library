@@ -1,0 +1,22 @@
+schema_version: 0.1.0-draft
+id: 9a5084cb-d3d1-4796-a0b2-e9b200da5be0
+work_item_id: 2ba3e923-7378-41e0-954b-a4fdb07a4986
+reviewer: codex
+reviewer_model: gpt-5-codex
+revision: 4d77d62a18c387fc35c64c34c8bc4bee79e3dd3f
+base: docket-record
+decision: accept
+findings:
+- number: 1
+  severity: medium
+  file: library/returns.go
+  line: 25
+  text: "Return puts no cap on a fine: a book kept for a year is charged $86.00, more than most books cost."
+answers:
+- finding: 1
+  done: waiting
+  decision: D-DHEVP
+reported_at: "2026-12-03T10:58:32Z"
+reported_by: kit-claude-opus-5-5
+after_event: cd44e5d0-2a65-4bbc-a660-92d18785a365
+source: Stated by the agent that reported it. The tracker read no code and made no review, and has not checked the commits named.
