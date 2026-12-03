@@ -3,7 +3,6 @@ Feature: Borrowing
   @BRW-01
   Rule: A member can borrow a book that is on the shelf
 
-    @wip
     @id-borrowing-a-book-on-the-shelf
     Scenario: Borrowing a book that is on the shelf
       Given a member with no books on loan
@@ -12,7 +11,6 @@ Feature: Borrowing
       Then the member has 1 book on loan
       And the due date is 21 days from today
 
-    @wip
     @id-borrowing-refused-at-the-limit
     Scenario: Borrowing is refused at five books
       Given a member with 5 books on loan
