@@ -1,0 +1,17 @@
+schema_version: 0.1.0-draft
+id: cffae1b1-a8cb-4df5-9b23-5286828312b7
+work_item_id: 12949085-e423-4688-9fe5-f039aa1e2353
+revision: ac03266c4a90dcd30bf8f6986702661b06627ef8
+recorded_at: "2026-12-03T10:58:01Z"
+recorded_by: wren-claude-opus-5-5
+scenarios:
+- scenario_id: borrowing-a-book-on-the-shelf
+  feature_path: features/borrowing.feature
+  text: "Scenario: Borrowing a book that is on the shelf\nGiven a member with no books on loan\nAnd \"The Hobbit\" is on the shelf\nWhen the librarian lends \"The Hobbit\" to the member\nThen the member has 1 book on loan\nAnd the due date is 21 days from today"
+  outcome: passed
+  test_run_id: 14b2af05-e8cf-4d56-b99f-e0dc44e06a6e
+- scenario_id: borrowing-refused-at-the-limit
+  feature_path: features/borrowing.feature
+  text: "Scenario: Borrowing is refused at five books\nGiven a member with 5 books on loan\nWhen the librarian tries to lend them another book\nThen the loan is refused\nAnd the librarian is told the member is at the limit of five"
+  outcome: passed
+  test_run_id: 14b2af05-e8cf-4d56-b99f-e0dc44e06a6e
