@@ -22,7 +22,6 @@ Feature: Renewals
   @RNW-02
   Rule: A member is reminded two days before a loan is due
 
-    @wip
     @id-renewals-reminder-two-days-before-it-is-due
     Scenario: A reminder two days before a loan is due
       Given a member has "Dune" on loan, due in 2 days
