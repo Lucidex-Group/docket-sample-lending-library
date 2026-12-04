@@ -1,0 +1,52 @@
+schema_version: 0.1.0-draft
+id: d6dd24e2-7e22-4c98-b0b0-1db0e384a961
+version: 0.3.0
+date: "2026-12-04"
+branch: main
+commit: c9e675b18963641c3d5fc0087fd8099035b1e121
+committed_at: "2026-12-04T11:18:49Z"
+pull_request:
+  number: 16
+  url: https://git.example.com/lending-library/pull/16
+pull_request_confirmed: true
+promoted_from: stage
+promotion_confirmed: true
+tags:
+- name: v0.3.0-pr16-2026-12-04
+  found: true
+- name: v0.3.0
+  found: true
+work_items:
+- id: d2e72748-baa7-47f3-af58-033ad15d00dc
+  code: W-FGBCD
+  branch: feature/w-fgbcd-library-cards-at-the-desk
+  merge: e7162e6ba41538a541a21d4b505c5b5d721c93e2
+  pull_request:
+    number: 13
+    url: https://git.example.com/lending-library/pull/13
+- id: d1e2b228-11df-43c5-9694-20468fec51a1
+  code: W-JCSYF
+  branch: feature/w-jcsyf-search-the-catalog
+  merge: 6c8b5cccc6dde9dc880da0187b8a543f565b2eb6
+  pull_request:
+    number: 14
+    url: https://git.example.com/lending-library/pull/14
+- id: 4eea0434-8f8f-40cf-9435-fd7c674b4a9b
+  code: W-BUF28
+  branch: fix/w-buf28-receipts-print-the-due-date
+  merge: 89d58a180473ef43a8b3f80d94d40e97d5bdfdb1
+  pull_request:
+    number: 15
+    url: https://git.example.com/lending-library/pull/15
+qa:
+  revision: 89d58a180473ef43a8b3f80d94d40e97d5bdfdb1
+  run: f63b25c0-c7f0-413d-a39f-7c2d57107806
+verified: All five scenarios of the release were verified by their tests on stage, after the whole suite passed there.
+notes:
+- New members get a card at the desk.
+- The catalog can be searched by title or author.
+- Receipts print the due date as the library's own day.
+accepted_by: sam-rivera
+reported_by: wren-claude-opus-5-5
+reported_at: "2026-12-04T11:18:50Z"
+provenance: "Read by the tracker from Git: that the commit is on the own line of main, the released branch, that it is a merge of two commits, and when it was made; for each work item named, the branch merged, the latest merge of it on the own line of what was promoted, after the commit the released branch was at before, and the pull request that merge's message names. That the commit is the merge that promoted stage was read from Git as well as from its title: stage holds the commit merged on its own line. Of its two tags, named from the version, the pull request's number and the date, 2 of 2 were found in this copy of the repository, on that commit; one not found may not have been made or not have been fetched, and the history reads the tags again each time it is shown. The pull request that promoted it was stated by the agent and is the one the commit's own message names on its Pull-request line. The commit QA tested was checked to be in what was released. Checked against the record: that the work items named, and the QA run, the QA report and the decision where they are named, exist. Stated by the agent and not checked: the version, the date, what was verified, the known faults, the notes and who accepted it. The time is when the release was reported to the tracker, stamped by its server."

@@ -1,0 +1,22 @@
+schema_version: 0.1.0-draft
+id: 3a2575d9-34b4-4ab7-9603-6b4b91595fe7
+work_item_id: a3b2404b-6651-4d3b-9650-e073d1a0704c
+reviewer: codex
+reviewer_model: gpt-5-codex
+revision: 13baa7fad5dbdf12069e512eb99a0b0fe9a16e3f
+base: docket-record
+decision: accept
+findings:
+- number: 1
+  severity: medium
+  file: library/transfers.go
+  line: 34
+  text: Send does not check the book is on the sending branch's shelf, so a book out on loan can be marked in transit.
+answers:
+- finding: 1
+  done: rejected
+  reason: Only books on the shelf can be scanned onto the van; a book on loan never reaches this step.
+reported_at: "2026-12-04T11:18:53Z"
+reported_by: kit-claude-opus-5-5
+after_event: 9c8e281a-8fa7-4c29-a029-23928749ad7a
+source: Stated by the agent that reported it. The tracker read no code and made no review, and has not checked the commits named.

@@ -1,0 +1,17 @@
+schema_version: 0.1.0-draft
+id: 30cddf72-a133-49c2-9a2e-4db9fb9ca3f8
+work_item_id: d1e2b228-11df-43c5-9694-20468fec51a1
+revision: 36f3bc58886df8058d5da04afc84385a6399d773
+recorded_at: "2026-12-04T11:18:51Z"
+recorded_by: moss-claude-opus-5-5
+scenarios:
+- scenario_id: search-finds-a-title
+  feature_path: features/search.feature
+  text: "Scenario: Finding a book by its title\nGiven the catalog holds \"The Hobbit\"\nWhen a member searches for \"hobbit\"\nThen \"The Hobbit\" is listed"
+  outcome: passed
+  test_run_id: cb4d620e-d504-4359-8959-734872ff02ae
+- scenario_id: search-finds-an-author
+  feature_path: features/search.feature
+  text: "Scenario: Finding every book by an author\nGiven the catalog holds \"Dune\" and \"Dune Messiah\" by Frank Herbert\nWhen a member searches for \"Herbert\"\nThen both books are listed"
+  outcome: passed
+  test_run_id: cb4d620e-d504-4359-8959-734872ff02ae
