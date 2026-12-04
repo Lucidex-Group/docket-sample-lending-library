@@ -3,7 +3,6 @@ Feature: Reports
   @RPT-01
   Rule: Each morning shows yesterday's loans and returns by branch
 
-    @wip
     @id-reports-daily-loans-and-returns-by-branch
     Scenario: Yesterday's loans and returns by branch
       Given Central lent 2 books and took 1 back yesterday
