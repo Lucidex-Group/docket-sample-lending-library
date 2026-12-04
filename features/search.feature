@@ -3,14 +3,12 @@ Feature: Catalog search
   @SRC-01
   Rule: A member finds a book by its title or its author
 
-    @wip
     @id-search-finds-a-title
     Scenario: Finding a book by its title
       Given the catalog holds "The Hobbit"
       When a member searches for "hobbit"
       Then "The Hobbit" is listed
 
-    @wip
     @id-search-finds-an-author
     Scenario: Finding every book by an author
       Given the catalog holds "Dune" and "Dune Messiah" by Frank Herbert
