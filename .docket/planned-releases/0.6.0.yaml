@@ -1,0 +1,26 @@
+schema_version: 0.1.0-draft
+id: 3f02f358-f3ef-4739-b87f-6fb1649405c8
+version: 0.6.0
+planned_by: fern-claude-opus-5-5
+planned_at: "2026-12-04T11:19:12Z"
+items:
+- id: c9197fb7-a705-42f5-880f-53db48580d86
+  code: W-3AE4X
+  placed_by: fern-claude-opus-5-5
+  placed_at: "2026-12-04T11:19:12Z"
+- id: 66c595cd-80a4-4bb2-9e79-a52204581753
+  code: W-JD47F
+  placed_by: fern-claude-opus-5-5
+  placed_at: "2026-12-04T11:19:12Z"
+changes:
+- what: put
+  item: c9197fb7-a705-42f5-880f-53db48580d86
+  by: fern-claude-opus-5-5
+  at: "2026-12-04T11:19:12Z"
+- what: put
+  item: 66c595cd-80a4-4bb2-9e79-a52204581753
+  by: fern-claude-opus-5-5
+  at: "2026-12-04T11:19:12Z"
+target:
+  worked_out_at: "2026-12-04T11:19:12Z"
+  unknown: "Not enough history yet for a target date: 2 finished small work items; 5 are needed; 0 finished large work items; 5 are needed."
