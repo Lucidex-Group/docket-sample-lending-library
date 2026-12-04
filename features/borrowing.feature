@@ -18,6 +18,13 @@ Feature: Borrowing
       Then the loan is refused
       And the librarian is told the member is at the limit of five
 
+    @wip
+    @id-borrowing-receipt-shows-the-local-due-date
+    Scenario: The receipt shows the due date as the library's own day
+      Given it is 7:45 pm at the library
+      When a member borrows "Dune"
+      Then the receipt says it is due back on the day three weeks on
+
   @BRW-02
   Rule: A member can reserve a book that is out on loan
 

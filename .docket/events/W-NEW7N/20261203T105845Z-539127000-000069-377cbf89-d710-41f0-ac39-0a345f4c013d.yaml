@@ -1,0 +1,11 @@
+schema_version: 0.1.0-draft
+id: 377cbf89-d710-41f0-ac39-0a345f4c013d
+item_kind: work-item
+item_id: fd3aea61-ed02-4acb-9caa-1ddf83c0b5ef
+event: attempt-started
+at: "2026-12-03T10:58:45Z"
+stamp_source: server
+participant: kit-claude-opus-5-5
+attempt_id: deef4efd-4f80-46b7-9b83-54774c83a828
+revision: 8db7035b864842f01d7d974e36915d992ac2ef40
+follows: first-work

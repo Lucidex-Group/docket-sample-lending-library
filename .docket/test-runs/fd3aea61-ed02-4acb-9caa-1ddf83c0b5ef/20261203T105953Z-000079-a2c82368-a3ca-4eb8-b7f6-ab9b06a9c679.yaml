@@ -1,0 +1,30 @@
+schema_version: 0.1.0-draft
+id: a2c82368-a3ca-4eb8-b7f6-ab9b06a9c679
+work_item_id: fd3aea61-ed02-4acb-9caa-1ddf83c0b5ef
+kind: unit
+target: go test -count=1 -v ./... in the coordination branch's folder, with renewals and reminders merged together (commit 6c7b48e)
+revision: 6dd2c75892045c65f6526bd5d476fc60079ca264
+results:
+  passed: 5
+  failed: 0
+environment:
+  location: local
+run_by: kit-claude-opus-5-5
+started_at: "2026-12-03T10:59:53Z"
+provenance: Results were stated by the agent; the tracker did not read a report. How long it took was stated by the agent, as when it began and when it ended, and was not read from a report; the tracker checked only that the end is not before the begin and not after its own clock. The time is when the run was reported to the tracker, stamped by its server.
+source: stated
+branch: feature/w-new7n-renewals
+uncommitted_changes: false
+scenario_results:
+- scenario_id: renewals-renewing-a-loan-before-it-is-due
+  outcome: passed
+- scenario_id: renewals-refused-when-someone-is-waiting
+  outcome: passed
+timing:
+  seconds: 0.0
+  source: stated
+  stated:
+    began: "2026-12-03T10:59:52Z"
+    ended: "2026-12-03T10:59:52Z"
+    seconds: 0.0
+machine: Mac

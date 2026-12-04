@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 49d834cd-bbf1-46a3-b17e-93cfd974a8fd
+item_kind: story
+item_id: S-HQ7SE
+event: written
+at: "2026-12-04T11:17:21Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: f7b653c521619cf3fcffe085cd9c4c806cfc6855

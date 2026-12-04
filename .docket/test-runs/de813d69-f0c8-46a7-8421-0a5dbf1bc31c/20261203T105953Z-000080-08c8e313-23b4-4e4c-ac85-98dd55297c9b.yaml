@@ -1,0 +1,28 @@
+schema_version: 0.1.0-draft
+id: 08c8e313-23b4-4e4c-ac85-98dd55297c9b
+work_item_id: de813d69-f0c8-46a7-8421-0a5dbf1bc31c
+kind: unit
+target: go test -count=1 -v ./... in the coordination branch's folder, with renewals and reminders merged together (commit 6c7b48e)
+revision: a35d1914c6daf5eb816098b815a87bb09c2a45d6
+results:
+  passed: 5
+  failed: 0
+environment:
+  location: local
+run_by: wren-claude-opus-5-5
+started_at: "2026-12-03T10:59:53Z"
+provenance: Results were stated by the agent; the tracker did not read a report. How long it took was stated by the agent, as when it began and when it ended, and was not read from a report; the tracker checked only that the end is not before the begin and not after its own clock. The time is when the run was reported to the tracker, stamped by its server.
+source: stated
+branch: feature/w-s2c4b-due-date-reminders
+uncommitted_changes: false
+scenario_results:
+- scenario_id: renewals-reminder-two-days-before-it-is-due
+  outcome: passed
+timing:
+  seconds: 0.0
+  source: stated
+  stated:
+    began: "2026-12-03T10:59:52Z"
+    ended: "2026-12-03T10:59:52Z"
+    seconds: 0.0
+machine: Mac

@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 32c336d7-e9c2-4f0e-81d1-0201d92a8089
+item_kind: story
+item_id: S-R8KCH
+event: written
+at: "2026-12-04T11:17:21Z"
+stamp_source: server
+participant: moss-claude-opus-5-5
+revision: f7b653c521619cf3fcffe085cd9c4c806cfc6855

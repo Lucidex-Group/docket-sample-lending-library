@@ -1,0 +1,16 @@
+schema_version: 0.1.0-draft
+id: 4d0bb16f-c8b2-4226-9c0b-1686be192dd9
+work_item_id: de813d69-f0c8-46a7-8421-0a5dbf1bc31c
+attempt_id: fee31add-a17e-4416-a9af-7ab2cdfeb497
+given_at: "2026-12-03T10:58:45Z"
+given_to: wren-claude-opus-5-5
+revision: 8db7035b864842f01d7d974e36915d992ac2ef40
+documents:
+- path: features/renewals.feature
+  kind: scenarios
+  role: designated
+  uncommitted: false
+- path: AGENTS.md
+  kind: agent instructions
+  role: designated
+  uncommitted: false
