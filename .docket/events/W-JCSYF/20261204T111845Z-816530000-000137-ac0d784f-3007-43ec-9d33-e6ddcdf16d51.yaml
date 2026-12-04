@@ -1,0 +1,11 @@
+schema_version: 0.1.0-draft
+id: ac0d784f-3007-43ec-9d33-e6ddcdf16d51
+item_kind: work-item
+item_id: d1e2b228-11df-43c5-9694-20468fec51a1
+event: status-changed
+from: active
+to: testing
+at: "2026-12-04T11:18:45Z"
+stamp_source: server
+participant: moss-claude-opus-5-5
+revision: 65c6aec2b9163b41d3def013c63d0efbc7062821

@@ -1,0 +1,99 @@
+schema_version: 0.1.0-draft
+id: 447c83ca-e5fc-4f6f-aaa0-f2aa1d6e5830
+kind: together
+environment: stage
+branch: stage
+revision: 7645d845d143d7724677e12b41ad1eadba01f28d
+baseline: main
+baseline_revision: a77cc4ca58480093fda1d1255b685ed717eddd90
+work_items:
+- id: d26abe4e-332f-44ee-9434-5c8dfeac2e3b
+  code: W-QZ7KJ
+  branch: feature/w-qz7kj-reservations
+  merge: 7645d845d143d7724677e12b41ad1eadba01f28d
+run_by: wren-claude-opus-5-5
+reported_at: "2026-12-03T10:58:30Z"
+built_by_runner:
+- W-QZ7KJ
+commands:
+- command: go build ./...
+  outcome: passed
+  observed: Built with no errors.
+  timing:
+    seconds: 1.0
+    source: stated
+    stated:
+      began: "2026-12-03T10:58:29Z"
+      ended: "2026-12-03T10:58:30Z"
+      seconds: 1.0
+  machine: Mac
+- command: go vet ./...
+  outcome: passed
+  observed: No findings.
+  timing:
+    seconds: 0.0
+    source: stated
+    stated:
+      began: "2026-12-03T10:58:30Z"
+      ended: "2026-12-03T10:58:30Z"
+      seconds: 0.0
+  machine: Mac
+- command: go test -count=1 -v ./...
+  outcome: passed
+  observed: Every test passed.
+  report: reports/suite-stage.txt
+  results:
+    passed: 4
+    failed: 0
+    skipped: 0
+  results_source: report
+  timing:
+    seconds: 0.089
+    source: report
+    parts:
+    - name: example.com/lending-library/library
+      seconds: 0.089
+      outcome: passed
+    parts_are: packages
+    seconds_from: the packages' times added together
+    tests_timed: 4
+    slowest:
+    - name: TestBorrowingABookOnTheShelf
+      seconds: 0.0
+    - name: TestBorrowingRefusedAtTheLimit
+      seconds: 0.0
+    - name: TestReservingABookOnTheShelfIsRefused
+      seconds: 0.0
+    - name: TestReservingABookOutOnLoan
+      seconds: 0.0
+  machine: Mac
+  output:
+    copy: 20261203T105830Z-000055-7645d84-447c83ca-e5fc-4f6f-aaa0-f2aa1d6e5830.c3.report.gz
+    form: go test
+    bytes: 417
+    compressed_bytes: 186
+    sha256: 68158786a53386de4b7aabf338a95d87e2a726e60814dc2e25dca3030ee60707
+regression:
+  built: 3
+  passed: 3
+  skipped: 0
+  failed: 0
+  no_test: 0
+  results:
+  - scenario_id: borrowing-a-book-on-the-shelf
+    outcome: passed
+    tests:
+    - TestBorrowingABookOnTheShelf
+  - scenario_id: borrowing-refused-at-the-limit
+    outcome: passed
+    tests:
+    - TestBorrowingRefusedAtTheLimit
+  - scenario_id: borrowing-reserving-a-book-out-on-loan
+    outcome: passed
+    tests:
+    - TestReservingABookOutOnLoan
+  limits: A test that names a scenario is not thereby shown to check it, and a test that has been weakened is not seen. The count says how far the run reaches; it does not prove the check is good.
+provenance: "This is a run of testing together and not a QA run: no scenario's result in it was stated by anyone. The environment's branch, the released branch and the commit the set is counted from, the work items of the set and the merges not placed were read by the tracker from Git, the project's setup and the record as it stood in the folder at the commit checked; whether the runner has an attempt on any of the set was read by the tracker from the record as it is now kept; the commit was checked against the folder. The released branch was read from the repository's own main; no remote's main is known to this repository. The counts of 1 command of 3 were read by the tracker from report files written by the project's tooling. The regression count, a result for each scenario built at the commit, was made by the tracker from those report files, the feature files and the test files in the folder checked: a test is tied to the scenarios named in the comment directly above where it is declared, and a Cucumber scenario by its own tag. A test that names a scenario is not thereby shown to check it, and a test that has been weakened is not seen. The count says how far the run reaches; it does not prove the check is good. The commands, their outcomes, what was observed, any other counts and the observations were stated by the agent. Each command's time was read by the tracker from its report file where it named one that gives a time, and was otherwise stated by the agent or not given; the machine each ran on was stated by the agent. The time is when the run was reported to the tracker, stamped by its server."
+timing:
+  source: none
+  not_timed: "A run of the whole suite is timed by its commands: each gives its time, and the times are added for each machine."

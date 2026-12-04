@@ -8,6 +8,7 @@ flow: "at-the-desk"
 scenario_ids:
   - "borrowing-a-book-on-the-shelf"
   - "borrowing-refused-at-the-limit"
+  - "borrowing-receipt-shows-the-local-due-date"
 origin: "stated"
 written_by: "wren-claude-opus-5-5"
 created: "2026-12-03"

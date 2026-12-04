@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: c8c3ba5a-c4f6-4f17-a3a5-c42c1f2c71bc
+item_kind: use-case
+item_id: U-36KQS
+event: written
+at: "2026-12-04T11:17:19Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: 02ce2829624b258ab422befe34374d76262f8189

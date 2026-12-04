@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 384f0f80-7706-4795-9274-7cbc373ab4ef
+work_item_id: 4eea0434-8f8f-40cf-9435-fd7c674b4a9b
+scope_revision: 428ae5c8e2a48da1dd876be6f6188685c8267b17
+recorded_at: "2026-12-04T11:18:43Z"
+recorded_by: wren-claude-opus-5-5
+agent_time_seconds:
+  low: 600.0
+  high: 1800.0

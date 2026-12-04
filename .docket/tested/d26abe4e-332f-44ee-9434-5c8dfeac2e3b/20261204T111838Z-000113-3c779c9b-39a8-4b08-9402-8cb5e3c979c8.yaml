@@ -1,0 +1,12 @@
+schema_version: 0.1.0-draft
+id: 3c779c9b-39a8-4b08-9402-8cb5e3c979c8
+work_item_id: d26abe4e-332f-44ee-9434-5c8dfeac2e3b
+revision: b754a8feae60010148a092cef8c537e66fea8459
+recorded_at: "2026-12-04T11:18:38Z"
+recorded_by: wren-claude-opus-5-5
+scenarios:
+- scenario_id: borrowing-reserving-a-book-out-on-loan
+  feature_path: features/borrowing.feature
+  text: "Scenario: Reserving a book that is out on loan\nGiven \"Dune\" is out on loan\nWhen a member reserves \"Dune\"\nThen the member is first in the queue for \"Dune\"\nAnd they are sent a message when it is returned"
+  outcome: passed
+  test_run_id: d899e937-c63f-498c-aafe-6edb8d824e10

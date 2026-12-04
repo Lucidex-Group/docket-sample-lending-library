@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 36ed0903-002a-48de-8eeb-26dc45f80b62
+item_kind: use-case
+item_id: U-CAZWX
+event: written
+at: "2026-12-04T11:17:19Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: 02ce2829624b258ab422befe34374d76262f8189
