@@ -1,0 +1,12 @@
+schema_version: 0.1.0-draft
+id: e5ca5d6e-f6db-48b6-b9e1-7f96ff83b618
+item_kind: work-item
+item_id: c9197fb7-a705-42f5-880f-53db48580d86
+event: attempt-started
+at: "2026-12-04T11:19:08Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+attempt_id: cc9ee250-1dba-4a13-b2a2-5d892591a1a4
+revision: 9f52f90a8153b122bee1d0e75cec7dfc5a4a1417
+follows: code-review
+findings: The barred card the code review found the kiosk accepted.
