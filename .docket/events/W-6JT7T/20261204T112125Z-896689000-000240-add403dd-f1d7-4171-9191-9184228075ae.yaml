@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: add403dd-f1d7-4171-9191-9184228075ae
+item_kind: work-item
+item_id: 3646de73-038f-46b6-8268-7d904f2f1ccf
+event: gate-passing
+at: "2026-12-04T11:21:25Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 7633f65ddc0c2df8ba1032595a37effe2179a321
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"Agreed. It goes on the next van, not a special trip.\""
