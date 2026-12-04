@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: 60a4ad38-6814-4f0c-b2c7-e8378a6762a7
+item_kind: work-item
+item_id: 66c595cd-80a4-4bb2-9e79-a52204581753
+event: gate-passing
+at: "2026-12-04T11:21:14Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 905d77a8a08778ebe9c369c1427faf521e02e73a
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"Robin checked the wording with the accessibility group. Agreed.\""
