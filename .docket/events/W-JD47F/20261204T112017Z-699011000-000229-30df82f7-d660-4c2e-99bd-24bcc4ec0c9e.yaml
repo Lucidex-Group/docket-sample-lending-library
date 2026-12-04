@@ -1,0 +1,10 @@
+schema_version: 0.1.0-draft
+id: 30df82f7-d660-4c2e-99bd-24bcc4ec0c9e
+item_kind: work-item
+item_id: 66c595cd-80a4-4bb2-9e79-a52204581753
+event: documents-named
+to: features/kiosk.feature, docs/plans/kiosk-borrowing.md
+at: "2026-12-04T11:20:17Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: 2901a551261973bb1aa31653ed53283e2b84f79d
