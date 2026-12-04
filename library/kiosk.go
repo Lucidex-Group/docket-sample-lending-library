@@ -18,7 +18,7 @@ func NewKiosk(lib *Library, cards *Cards) *Kiosk { return &Kiosk{lib: lib, cards
 // Scan starts a session for the card scanned.
 func (k *Kiosk) Scan(number string) error {
 	card, ok := k.cards.Find(number)
-	if !ok {
+	if !ok || card.Barred {
 		return ErrCardNotAccepted
 	}
 	k.member = card.Number
