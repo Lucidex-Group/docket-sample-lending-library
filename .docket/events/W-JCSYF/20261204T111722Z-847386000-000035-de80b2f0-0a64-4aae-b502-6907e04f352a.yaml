@@ -1,0 +1,10 @@
+schema_version: 0.1.0-draft
+id: de80b2f0-0a64-4aae-b502-6907e04f352a
+item_kind: work-item
+item_id: d1e2b228-11df-43c5-9694-20468fec51a1
+event: story-set
+to: search-by-title-or-author
+at: "2026-12-04T11:17:22Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: ac6b0a870003afbf1df0f26922c0601310c5e0e1
