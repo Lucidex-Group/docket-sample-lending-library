@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: eb9df92b-541e-4235-be66-334af714e657
+work_item_id: 11960d74-915d-4c00-b420-9243b4f03b7f
+story_id: replace-a-lost-card
+follows: first-work
+scope_revision: a129590d85ff3c1ea62d3e5e9eca8bdd8af31214
+outcome: completed
+started_at: "2026-12-04T11:18:59Z"
+ended_at: "2026-12-04T11:19:05Z"
+actor: fern-claude-opus-5-5
+agent_configuration:
+  name: fern
+  model: claude-opus-5-5
+observations:
+  agent_duration_seconds: 6.0
+  tokens_unavailable_reason: A made-up sample project; no tokens were counted.
+provenance: Start and end were stamped by the tracker's server. Token counts, or the reason there are none, and the model name were stated by the agent.
+coverage_notes: Human effort and waiting were not observed.

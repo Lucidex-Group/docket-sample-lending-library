@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: b21f5387-3ce3-4354-b963-ef49760f24aa
+work_item_id: dab11513-fa81-4424-a56b-5687c52c77f1
+story_id: daily-circulation-report
+follows: first-work
+scope_revision: a129590d85ff3c1ea62d3e5e9eca8bdd8af31214
+outcome: completed
+started_at: "2026-12-04T11:19:02Z"
+ended_at: "2026-12-04T11:19:06Z"
+actor: moss-claude-opus-5-5
+agent_configuration:
+  name: moss
+  model: claude-opus-5-5
+observations:
+  agent_duration_seconds: 4.0
+  tokens_unavailable_reason: A made-up sample project; no tokens were counted.
+provenance: Start and end were stamped by the tracker's server. Token counts, or the reason there are none, and the model name were stated by the agent.
+coverage_notes: Human effort and waiting were not observed.
