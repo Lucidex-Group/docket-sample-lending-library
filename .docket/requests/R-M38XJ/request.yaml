@@ -7,4 +7,13 @@ filed_by: wren-claude-opus-5-5
 through: call
 made_at: "2026-12-04T11:20:31.254497Z"
 note: Said by Casey Lindqvist at the systems meeting.
-state: waiting
+state: settled
+outcome: became
+work_items:
+- W-G2M84
+settled_by: wren-claude-opus-5-5
+settled_at: "2026-12-04T11:20:31.412529Z"
+history:
+- what: settled
+  by: wren-claude-opus-5-5
+  at: "2026-12-04T11:20:31.412529Z"
