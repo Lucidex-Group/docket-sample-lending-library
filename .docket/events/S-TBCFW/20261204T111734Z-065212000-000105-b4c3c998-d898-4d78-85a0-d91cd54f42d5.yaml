@@ -1,0 +1,10 @@
+schema_version: 0.1.0-draft
+id: b4c3c998-d898-4d78-85a0-d91cd54f42d5
+item_kind: story
+item_id: S-TBCFW
+event: sized
+to: M
+at: "2026-12-04T11:17:34Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: aa5af7a53e265f7cade7aa71e60302e33f212e02

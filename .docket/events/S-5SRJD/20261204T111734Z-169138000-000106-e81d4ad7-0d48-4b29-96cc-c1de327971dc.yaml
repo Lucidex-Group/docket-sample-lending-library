@@ -1,0 +1,10 @@
+schema_version: 0.1.0-draft
+id: e81d4ad7-0d48-4b29-96cc-c1de327971dc
+item_kind: story
+item_id: S-5SRJD
+event: sized
+to: L
+at: "2026-12-04T11:17:34Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: aa5af7a53e265f7cade7aa71e60302e33f212e02

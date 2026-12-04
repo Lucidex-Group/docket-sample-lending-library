@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: 496feeef-d1aa-4634-9109-96edef0addf7
+version: 0.3.0
+planned_by: kit-claude-opus-5-5
+planned_at: "2026-12-03T10:58:33Z"
+items:
+- id: 2ba3e923-7378-41e0-954b-a4fdb07a4986
+  code: W-W8MJX
+  placed_by: kit-claude-opus-5-5
+  placed_at: "2026-12-03T10:58:33Z"
+changes:
+- what: put
+  item: 2ba3e923-7378-41e0-954b-a4fdb07a4986
+  by: kit-claude-opus-5-5
+  at: "2026-12-03T10:58:33Z"
+target:
+  worked_out_at: "2026-12-03T10:58:33Z"
+  unknown: Its items are all built, so nothing is left to work out a target for.

@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 50c967d3-a333-41e3-92db-57f59ca3d87c
+item_kind: use-case
+item_id: U-9FHGC
+event: written
+at: "2026-12-04T11:17:19Z"
+stamp_source: server
+participant: moss-claude-opus-5-5
+revision: 02ce2829624b258ab422befe34374d76262f8189

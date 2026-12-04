@@ -1,0 +1,10 @@
+schema_version: 0.1.0-draft
+id: eafc68c9-5616-4f9f-847b-8f59d49cb19b
+item_kind: work-item
+item_id: d1e2b228-11df-43c5-9694-20468fec51a1
+event: assigned
+to: moss
+at: "2026-12-04T11:17:22Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: ac6b0a870003afbf1df0f26922c0601310c5e0e1

@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: fbff09ce-b2de-47c5-bec9-a0d20fdcabc4
+item_kind: story
+item_id: S-ZM454
+event: scenarios-changed
+at: "2026-12-04T11:17:22Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: 60ba3671660339c8792dd28d55ac1875a47ba373

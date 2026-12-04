@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: de0b10b6-6300-4823-bb57-2fef493d31d9
+item_kind: use-case
+item_id: U-JCR3E
+event: written
+at: "2026-12-04T11:17:18Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: 02ce2829624b258ab422befe34374d76262f8189

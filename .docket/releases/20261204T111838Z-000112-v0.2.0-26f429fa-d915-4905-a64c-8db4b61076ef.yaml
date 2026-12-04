@@ -1,0 +1,36 @@
+schema_version: 0.1.0-draft
+id: 26f429fa-d915-4905-a64c-8db4b61076ef
+version: 0.2.0
+date: "2026-12-04"
+branch: main
+commit: f8366867b9185fabf7dbfcfd9bf66c01c0c5cce4
+committed_at: "2026-12-04T11:18:38Z"
+pull_request:
+  number: 9
+  url: https://git.example.com/lending-library/pull/9
+pull_request_confirmed: true
+promoted_from: stage
+promotion_confirmed: true
+tags:
+- name: v0.2.0-pr9-2026-12-04
+  found: true
+- name: v0.2.0
+  found: true
+work_items:
+- id: d26abe4e-332f-44ee-9434-5c8dfeac2e3b
+  code: W-QZ7KJ
+  branch: feature/w-qz7kj-reservations
+  merge: 7645d845d143d7724677e12b41ad1eadba01f28d
+  pull_request:
+    number: 7
+    url: https://git.example.com/lending-library/pull/7
+qa:
+  revision: 7645d845d143d7724677e12b41ad1eadba01f28d
+  run: cc7ae969-b55e-4d2b-ad42-136e136adb92
+verified: The reservation scenario was verified by its test on stage, after the whole suite passed there.
+notes:
+- Members can reserve a book that is out, and the first in the queue is told when it is back.
+accepted_by: sam-rivera
+reported_by: wren-claude-opus-5-5
+reported_at: "2026-12-04T11:18:38Z"
+provenance: "Read by the tracker from Git: that the commit is on the own line of main, the released branch, that it is a merge of two commits, and when it was made; for each work item named, the branch merged, the latest merge of it on the own line of what was promoted, after the commit the released branch was at before, and the pull request that merge's message names. That the commit is the merge that promoted stage was read from Git as well as from its title: stage holds the commit merged on its own line. Of its two tags, named from the version, the pull request's number and the date, 2 of 2 were found in this copy of the repository, on that commit; one not found may not have been made or not have been fetched, and the history reads the tags again each time it is shown. The pull request that promoted it was stated by the agent and is the one the commit's own message names on its Pull-request line. The commit QA tested was checked to be in what was released. Checked against the record: that the work items named, and the QA run, the QA report and the decision where they are named, exist. Stated by the agent and not checked: the version, the date, what was verified, the known faults, the notes and who accepted it. The time is when the release was reported to the tracker, stamped by its server."

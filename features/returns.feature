@@ -18,3 +18,14 @@ Feature: Returns
       Given a member has a book 4 days overdue
       When the librarian scans it at the returns desk
       Then a fine of $1.00 is shown, at 25 cents a day
+
+  @RET-03
+  Rule: A book can be returned at any branch
+
+    @wip
+    @id-returns-at-another-branch-starts-a-transfer
+    Scenario: Returning at another branch
+      Given a member borrowed "Dune" at Central
+      When they return it at Eastside
+      Then the loan is closed
+      And "Dune" is marked to go back to Central
