@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: d3fb6b79-1846-4a8e-a5d0-d97101a256c2
+work_item_id: d1e2b228-11df-43c5-9694-20468fec51a1
+story_id: search-by-title-or-author
+follows: first-work
+scope_revision: 36f3bc58886df8058d5da04afc84385a6399d773
+outcome: completed
+started_at: "2026-12-04T11:18:41Z"
+ended_at: "2026-12-04T11:18:50Z"
+actor: moss-claude-opus-5-5
+agent_configuration:
+  name: moss
+  model: claude-opus-5-5
+observations:
+  agent_duration_seconds: 9.0
+  tokens_unavailable_reason: A made-up sample project; no tokens were counted.
+provenance: Start and end were stamped by the tracker's server. Token counts, or the reason there are none, and the model name were stated by the agent.
+coverage_notes: Human effort and waiting were not observed.

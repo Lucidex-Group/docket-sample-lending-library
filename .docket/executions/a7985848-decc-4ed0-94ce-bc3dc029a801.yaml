@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: a7985848-decc-4ed0-94ce-bc3dc029a801
+work_item_id: d2e72748-baa7-47f3-af58-033ad15d00dc
+story_id: get-a-library-card-at-the-desk
+follows: first-work
+scope_revision: 36f3bc58886df8058d5da04afc84385a6399d773
+outcome: completed
+started_at: "2026-12-04T11:18:39Z"
+ended_at: "2026-12-04T11:18:50Z"
+actor: fern-claude-opus-5-5
+agent_configuration:
+  name: fern
+  model: claude-opus-5-5
+observations:
+  agent_duration_seconds: 11.0
+  tokens_unavailable_reason: A made-up sample project; no tokens were counted.
+provenance: Start and end were stamped by the tracker's server. Token counts, or the reason there are none, and the model name were stated by the agent.
+coverage_notes: Human effort and waiting were not observed.

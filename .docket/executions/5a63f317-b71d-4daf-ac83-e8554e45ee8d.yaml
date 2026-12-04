@@ -1,0 +1,17 @@
+schema_version: 0.1.0-draft
+id: 5a63f317-b71d-4daf-ac83-e8554e45ee8d
+work_item_id: 4eea0434-8f8f-40cf-9435-fd7c674b4a9b
+follows: first-work
+scope_revision: 36f3bc58886df8058d5da04afc84385a6399d773
+outcome: completed
+started_at: "2026-12-04T11:18:43Z"
+ended_at: "2026-12-04T11:18:51Z"
+actor: wren-claude-opus-5-5
+agent_configuration:
+  name: wren
+  model: claude-opus-5-5
+observations:
+  agent_duration_seconds: 8.0
+  tokens_unavailable_reason: A made-up sample project; no tokens were counted.
+provenance: Start and end were stamped by the tracker's server. Token counts, or the reason there are none, and the model name were stated by the agent.
+coverage_notes: Human effort and waiting were not observed.

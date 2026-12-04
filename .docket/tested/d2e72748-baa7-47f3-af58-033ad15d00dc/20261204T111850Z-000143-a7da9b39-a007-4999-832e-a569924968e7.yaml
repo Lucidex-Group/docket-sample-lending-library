@@ -1,0 +1,17 @@
+schema_version: 0.1.0-draft
+id: a7da9b39-a007-4999-832e-a569924968e7
+work_item_id: d2e72748-baa7-47f3-af58-033ad15d00dc
+revision: 36f3bc58886df8058d5da04afc84385a6399d773
+recorded_at: "2026-12-04T11:18:50Z"
+recorded_by: fern-claude-opus-5-5
+scenarios:
+- scenario_id: membership-new-member-gets-a-card
+  feature_path: features/membership.feature
+  text: "Scenario: A new member gets a card\nGiven a visitor shows a proof of address at the desk\nWhen the librarian issues them a card\nThen they have a card with a new number\nAnd the card can be found by its number"
+  outcome: passed
+  test_run_id: b42427fe-1b76-484d-b7d0-8ca1b2b05884
+- scenario_id: membership-refused-without-proof-of-address
+  feature_path: features/membership.feature
+  text: "Scenario: No card without a proof of address\nGiven a visitor has no proof of address with them\nWhen the librarian tries to issue a card\nThen no card is issued\nAnd the librarian is told a card needs proof of address"
+  outcome: passed
+  test_run_id: b42427fe-1b76-484d-b7d0-8ca1b2b05884

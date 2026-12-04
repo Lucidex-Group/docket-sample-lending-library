@@ -1,0 +1,12 @@
+schema_version: 0.1.0-draft
+id: fa475839-82a8-4a8c-9faa-63a7ae3eadd4
+work_item_id: 4eea0434-8f8f-40cf-9435-fd7c674b4a9b
+revision: 36f3bc58886df8058d5da04afc84385a6399d773
+recorded_at: "2026-12-04T11:18:51Z"
+recorded_by: wren-claude-opus-5-5
+scenarios:
+- scenario_id: borrowing-receipt-shows-the-local-due-date
+  feature_path: features/borrowing.feature
+  text: "Scenario: The receipt shows the due date as the library's own day\nGiven it is 7:45 pm at the library\nWhen a member borrows \"Dune\"\nThen the receipt says it is due back on the day three weeks on"
+  outcome: passed
+  test_run_id: 9c43e9e7-663e-45dd-9a1a-77e5eada3c60
