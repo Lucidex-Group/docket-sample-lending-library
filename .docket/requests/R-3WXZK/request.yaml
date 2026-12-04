@@ -7,4 +7,13 @@ filed_by: wren-claude-opus-5-5
 through: call
 made_at: "2026-12-04T11:20:19.078575Z"
 note: Said by Ari Bennett at the desk.
-state: waiting
+state: settled
+outcome: became
+work_items:
+- W-H7FK5
+settled_by: wren-claude-opus-5-5
+settled_at: "2026-12-04T11:20:19.262Z"
+history:
+- what: settled
+  by: wren-claude-opus-5-5
+  at: "2026-12-04T11:20:19.262Z"
