@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: 6ba824db-1a09-41e6-a47c-819fb928d9b7
+item_kind: work-item
+item_id: f5b11f45-4b3d-4f6d-891a-1ca464b0a1c2
+event: gate-passing
+at: "2026-12-04T11:21:23Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: cc61932c23ef1b2398da264d5650e8bae77c22e3
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"Agreed, a week is right.\""
