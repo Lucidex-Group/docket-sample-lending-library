@@ -7,4 +7,10 @@ filed_by: wren-claude-opus-5-5
 through: call
 made_at: "2026-12-04T11:20:31.682478Z"
 note: Said by Jo Marlow at the branch managers' meeting.
-state: waiting
+state: taken-up
+taken_by: fern-claude-opus-5-5
+taken_at: "2026-12-04T11:20:31.835055Z"
+history:
+- what: taken-up
+  by: fern-claude-opus-5-5
+  at: "2026-12-04T11:20:31.835055Z"
