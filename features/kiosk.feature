@@ -3,7 +3,6 @@ Feature: Self-service kiosk
   @KSK-01
   Rule: A member can borrow at the kiosk with a card scan
 
-    @wip
     @id-kiosk-borrow-with-card-scan
     Scenario: Borrowing with a card scan
       Given a member scans their card at the kiosk
@@ -11,7 +10,6 @@ Feature: Self-service kiosk
       Then "Dune" is lent to them
       And the kiosk shows its due date
 
-    @wip
     @id-kiosk-refused-at-the-limit-shows-why
     Scenario: The kiosk says why at the limit
       Given a member with 5 books on loan scans their card
