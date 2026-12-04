@@ -3,14 +3,12 @@ Feature: The hold shelf
   @HLD-01
   Rule: A held book waits seven days for its member
 
-    @wip
     @id-holds-held-book-waits-seven-days
     Scenario: A held book waits seven days
       Given "Dune" comes back and a member reserved it
       When it goes on the hold shelf
       Then it is held for that member for seven days
 
-    @wip
     @id-holds-picked-up-hold-becomes-a-loan
     Scenario: A collected hold becomes a loan
       Given "Dune" is on the hold shelf for a member
