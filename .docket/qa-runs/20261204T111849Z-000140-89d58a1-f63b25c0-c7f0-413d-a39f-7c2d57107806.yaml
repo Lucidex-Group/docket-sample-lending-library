@@ -1,0 +1,93 @@
+schema_version: 0.1.0-draft
+id: f63b25c0-c7f0-413d-a39f-7c2d57107806
+kind: qa
+environment: stage
+branch: stage
+revision: 89d58a180473ef43a8b3f80d94d40e97d5bdfdb1
+baseline: main
+baseline_revision: f8366867b9185fabf7dbfcfd9bf66c01c0c5cce4
+work_items:
+- id: d2e72748-baa7-47f3-af58-033ad15d00dc
+  code: W-FGBCD
+  branch: feature/w-fgbcd-library-cards-at-the-desk
+  merge: e7162e6ba41538a541a21d4b505c5b5d721c93e2
+- id: d1e2b228-11df-43c5-9694-20468fec51a1
+  code: W-JCSYF
+  branch: feature/w-jcsyf-search-the-catalog
+  merge: 6c8b5cccc6dde9dc880da0187b8a543f565b2eb6
+- id: 4eea0434-8f8f-40cf-9435-fd7c674b4a9b
+  code: W-BUF28
+  branch: fix/w-buf28-receipts-print-the-due-date
+  merge: 89d58a180473ef43a8b3f80d94d40e97d5bdfdb1
+run_by: wren-claude-opus-5-5
+reported_at: "2026-12-04T11:18:49Z"
+built_by_runner:
+- W-BUF28
+commands:
+- command: go test -count=1 -v -run "^(TestCardRefusedWithoutProofOfAddress|TestNewMemberGetsACard|TestReceiptShowsTheLocalDueDate|TestSearchFindsATitle|TestSearchFindsAnAuthor)$" ./library
+  outcome: passed
+  observed: Every test of the release set passed on stage.
+  report: reports/qa-0.3.0.txt
+  results:
+    passed: 5
+    failed: 0
+    skipped: 0
+  results_source: report
+  timing:
+    seconds: 0.051
+    source: report
+    parts:
+    - name: example.com/lending-library/library
+      seconds: 0.051
+      outcome: passed
+    parts_are: packages
+    seconds_from: the packages' times added together
+    tests_timed: 5
+    slowest:
+    - name: TestCardRefusedWithoutProofOfAddress
+      seconds: 0.0
+    - name: TestNewMemberGetsACard
+      seconds: 0.0
+    - name: TestReceiptShowsTheLocalDueDate
+      seconds: 0.0
+    - name: TestSearchFindsATitle
+      seconds: 0.0
+    - name: TestSearchFindsAnAuthor
+      seconds: 0.0
+  machine: Mac
+  output:
+    copy: 20261204T111849Z-000140-89d58a1-f63b25c0-c7f0-413d-a39f-7c2d57107806.c1.report.gz
+    form: go test
+    bytes: 469
+    compressed_bytes: 216
+    sha256: 1d1ed20389e3b0946dc7393d6aa01c168c6ad5583a9345e2dfc7ee015f0547cd
+scenarios:
+- scenario_id: membership-new-member-gets-a-card
+  outcome: verified
+  test: TestNewMemberGetsACard
+  text: "Scenario: A new member gets a card\nGiven a visitor shows a proof of address at the desk\nWhen the librarian issues them a card\nThen they have a card with a new number\nAnd the card can be found by its number"
+- scenario_id: membership-refused-without-proof-of-address
+  outcome: verified
+  test: TestCardRefusedWithoutProofOfAddress
+  text: "Scenario: No card without a proof of address\nGiven a visitor has no proof of address with them\nWhen the librarian tries to issue a card\nThen no card is issued\nAnd the librarian is told a card needs proof of address"
+- scenario_id: search-finds-a-title
+  outcome: verified
+  test: TestSearchFindsATitle
+  text: "Scenario: Finding a book by its title\nGiven the catalog holds \"The Hobbit\"\nWhen a member searches for \"hobbit\"\nThen \"The Hobbit\" is listed"
+- scenario_id: search-finds-an-author
+  outcome: verified
+  test: TestSearchFindsAnAuthor
+  text: "Scenario: Finding every book by an author\nGiven the catalog holds \"Dune\" and \"Dune Messiah\" by Frank Herbert\nWhen a member searches for \"Herbert\"\nThen both books are listed"
+- scenario_id: borrowing-receipt-shows-the-local-due-date
+  outcome: verified
+  test: TestReceiptShowsTheLocalDueDate
+  text: "Scenario: The receipt shows the due date as the library's own day\nGiven it is 7:45 pm at the library\nWhen a member borrows \"Dune\"\nThen the receipt says it is due back on the day three weeks on"
+provenance: The environment's branch, the released branch and the commit the set is counted from, the work items of the set, the merges not placed and the work items that name no scenario were read by the tracker from Git, the project's setup and the record as it stood in the folder at the commit checked; whether the runner has an attempt on any of the set was read by the tracker from the record as it is now kept; the commit was checked against the folder. The released branch was read from the repository's own main, which holds every commit of origin/main as it was last fetched. The scenarios the set's work items name, which of them are withdrawn and each scenario's words were read by the tracker from the record as it stood in the folder at the commit checked, and not from the record as it is now kept. The counts of 1 command of 1 were read by the tracker from report files written by the project's tooling. The commands, their outcomes, what was observed, any other counts, each scenario's outcome, test and note, and the observations were stated by the agent. How long the check took was stated by QA, as when it began and when it ended. Each command's time was read by the tracker from its report file where it named one that gives a time, and was otherwise stated by the agent or not given; the machine each ran on was stated by the agent. QA stated that it started from the run of the whole suite 6dade726-b510-4a1b-b5fc-b9a50ba92f7e and did not run the whole suite again; the tracker checked that that run is a run of the whole suite of the same environment and commit, neither withdrawn nor corrected, and cannot know what QA relied on. The time is when the run was reported to the tracker, stamped by its server.
+timing:
+  seconds: 0.0
+  source: stated
+  stated:
+    began: "2026-12-04T11:18:49Z"
+    ended: "2026-12-04T11:18:49Z"
+    seconds: 0.0
+suite_run: 6dade726-b510-4a1b-b5fc-b9a50ba92f7e
