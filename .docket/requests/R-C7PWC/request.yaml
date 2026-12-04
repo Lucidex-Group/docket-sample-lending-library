@@ -7,4 +7,13 @@ filed_by: wren-claude-opus-5-5
 through: call
 made_at: "2026-12-04T11:20:18.014576Z"
 note: Said by Robin Hale at the accessibility group.
-state: waiting
+state: settled
+outcome: became
+work_items:
+- W-JD47F
+settled_by: wren-claude-opus-5-5
+settled_at: "2026-12-04T11:20:18.400063Z"
+history:
+- what: settled
+  by: wren-claude-opus-5-5
+  at: "2026-12-04T11:20:18.400063Z"
