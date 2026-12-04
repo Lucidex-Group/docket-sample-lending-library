@@ -20,7 +20,6 @@ Feature: Membership
   @MEM-02
   Rule: A lost card is barred and replaced
 
-    @wip
     @id-membership-lost-card-is-barred
     Scenario: A lost card is barred
       Given a member reports their card lost
