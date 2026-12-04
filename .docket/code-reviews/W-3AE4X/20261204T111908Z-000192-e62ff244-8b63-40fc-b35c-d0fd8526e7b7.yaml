@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: e62ff244-8b63-40fc-b35c-d0fd8526e7b7
+work_item_id: c9197fb7-a705-42f5-880f-53db48580d86
+reviewer: codex
+reviewer_model: gpt-5-codex
+revision: 8e360abd55cac536b9a5f61f80b60efab4f71bf2
+base: docket-record
+decision: revise
+findings:
+- number: 1
+  severity: high
+  file: library/kiosk.go
+  line: 24
+  text: Scan accepts a card that has been barred as lost, so a lost card can still borrow at the kiosk.
+reported_at: "2026-12-04T11:19:08Z"
+reported_by: fern-claude-opus-5-5
+after_event: 6464d26b-513e-410f-9016-67730971b395
+source: Stated by the agent that reported it. The tracker read no code and made no review, and has not checked the commits named.
