@@ -7,12 +7,15 @@ filed_by: wren-claude-opus-5-5
 through: call
 made_at: "2026-12-04T11:20:19.404789Z"
 note: Reported by Casey Lindqvist by email.
-state: taken-up
-taken_by: kit-claude-opus-5-5
-taken_at: "2026-12-04T11:20:30.559128Z"
+state: settled
 reports_wrong:
   by: kit-claude-opus-5-5
   at: "2026-12-04T11:20:30.709907Z"
+outcome: became
+work_items:
+- W-FKGXY
+settled_by: kit-claude-opus-5-5
+settled_at: "2026-12-04T11:20:30.839763Z"
 history:
 - what: taken-up
   by: kit-claude-opus-5-5
@@ -20,3 +23,6 @@ history:
 - what: report-marked
   by: kit-claude-opus-5-5
   at: "2026-12-04T11:20:30.709907Z"
+- what: settled
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:20:30.839763Z"
