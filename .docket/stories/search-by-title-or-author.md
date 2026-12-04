@@ -11,6 +11,7 @@ scenario_ids:
 origin: "stated"
 written_by: "fern-claude-opus-5-5"
 created: "2026-12-04"
+size: "S"
 ---
 
 # Search by title or author

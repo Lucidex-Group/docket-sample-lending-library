@@ -10,6 +10,7 @@ scenario_ids:
 origin: "stated"
 written_by: "fern-claude-opus-5-5"
 created: "2026-12-04"
+size: "S"
 ---
 
 # Waive a fine with a reason
