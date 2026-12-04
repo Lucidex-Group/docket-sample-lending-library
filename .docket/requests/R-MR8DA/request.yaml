@@ -10,7 +10,13 @@ note: Reported by Casey Lindqvist by email.
 state: taken-up
 taken_by: kit-claude-opus-5-5
 taken_at: "2026-12-04T11:20:30.559128Z"
+reports_wrong:
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:20:30.709907Z"
 history:
 - what: taken-up
   by: kit-claude-opus-5-5
   at: "2026-12-04T11:20:30.559128Z"
+- what: report-marked
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:20:30.709907Z"
