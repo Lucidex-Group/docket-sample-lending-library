@@ -1,0 +1,11 @@
+schema_version: 0.1.0-draft
+id: 265623d7-316e-4d02-8b7c-fee7dc7b40e1
+item_kind: work-item
+item_id: c9197fb7-a705-42f5-880f-53db48580d86
+event: status-changed
+from: draft
+to: ready
+at: "2026-12-04T11:19:06Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: 4b551ea1b4afc9c51369273c25ae229d8d17961c
