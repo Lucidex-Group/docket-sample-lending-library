@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: fed81818-7e91-4cd2-be04-feaf5541b33d
+item_kind: work-item
+item_id: 0c1a7fd3-a2db-40cc-9366-a4745442b765
+event: gate-passing
+at: "2026-12-04T11:21:19Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 1a254d275d23ab09e4bd19fb12615d5f19ec080a
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"Agreed. The desk still sees the proof of address.\""
