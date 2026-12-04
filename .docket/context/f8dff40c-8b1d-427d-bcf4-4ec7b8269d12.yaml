@@ -1,0 +1,12 @@
+schema_version: 0.1.0-draft
+id: 9fb80ff6-a2e6-4c73-a051-d0985ec2bf78
+work_item_id: 30c59ce5-f048-4c5e-9b20-76f96cb35f4e
+attempt_id: f8dff40c-8b1d-427d-bcf4-4ec7b8269d12
+given_at: "2026-12-04T11:20:16Z"
+given_to: moss-claude-opus-5-5
+revision: fb9eb700bf5bf1e3579a9dbe138778450bc48d1e
+documents:
+- path: AGENTS.md
+  kind: agent instructions
+  role: designated
+  uncommitted: false

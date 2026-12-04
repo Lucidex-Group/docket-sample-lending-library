@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: 2568c1d6-3deb-4f1c-9d62-93c577fdaee3
+work_item_id: 30c59ce5-f048-4c5e-9b20-76f96cb35f4e
+scope_revision: fb9eb700bf5bf1e3579a9dbe138778450bc48d1e
+recorded_at: "2026-12-04T11:20:16Z"
+recorded_by: moss-claude-opus-5-5
+agent_time_seconds:
+  low: 1200.0
+  high: 2700.0
