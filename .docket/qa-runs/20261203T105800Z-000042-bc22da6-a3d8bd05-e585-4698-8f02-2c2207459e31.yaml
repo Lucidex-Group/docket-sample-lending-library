@@ -1,0 +1,72 @@
+schema_version: 0.1.0-draft
+id: a3d8bd05-e585-4698-8f02-2c2207459e31
+kind: qa
+environment: stage
+branch: stage
+revision: bc22da62e46c750760c9ccadcdf0610a5ef97419
+baseline: main
+baseline_revision: 4b3f59e39424ef699092e3fb58b39d5b272f62cf
+work_items:
+- id: 12949085-e423-4688-9fe5-f039aa1e2353
+  code: W-4EYY4
+  branch: feature/w-4eyy4-borrowing-at-the-desk
+  merge: 40e8f7e28c3936035746309f65ef931c65d4db13
+setup_merges:
+- commit: bc22da62e46c750760c9ccadcdf0610a5ef97419
+  title: Merge branch 'setup/adopt-docket' into stage
+run_by: wren-claude-opus-5-5
+reported_at: "2026-12-03T10:58:00Z"
+built_by_runner:
+- W-4EYY4
+commands:
+- command: go test -count=1 -v -run TestBorrowing ./library
+  outcome: passed
+  observed: Both tests of borrowing passed on stage.
+  report: reports/qa-borrowing.txt
+  results:
+    passed: 2
+    failed: 0
+    skipped: 0
+  results_source: report
+  timing:
+    seconds: 0.057
+    source: report
+    parts:
+    - name: example.com/lending-library/library
+      seconds: 0.057
+      outcome: passed
+    parts_are: packages
+    seconds_from: the packages' times added together
+    tests_timed: 2
+    slowest:
+    - name: TestBorrowingABookOnTheShelf
+      seconds: 0.0
+    - name: TestBorrowingRefusedAtTheLimit
+      seconds: 0.0
+  machine: Mac
+  output:
+    copy: 20261203T105800Z-000042-bc22da6-a3d8bd05-e585-4698-8f02-2c2207459e31.c1.report.gz
+    form: go test
+    bytes: 229
+    compressed_bytes: 152
+    sha256: 37c862efda7711bd12e9d81429cc5351f132ef11417d2d9f1bc0560cb9bdb3fe
+scenarios:
+- scenario_id: borrowing-a-book-on-the-shelf
+  outcome: verified
+  test: TestBorrowingABookOnTheShelf
+  text: "Scenario: Borrowing a book that is on the shelf\nGiven a member with no books on loan\nAnd \"The Hobbit\" is on the shelf\nWhen the librarian lends \"The Hobbit\" to the member\nThen the member has 1 book on loan\nAnd the due date is 21 days from today"
+- scenario_id: borrowing-refused-at-the-limit
+  outcome: verified
+  test: TestBorrowingRefusedAtTheLimit
+  text: "Scenario: Borrowing is refused at five books\nGiven a member with 5 books on loan\nWhen the librarian tries to lend them another book\nThen the loan is refused\nAnd the librarian is told the member is at the limit of five"
+observations:
+- "The due date was also checked by hand for a loan made late in the evening: it falls on the right day."
+provenance: The environment's branch, the released branch and the commit the set is counted from, the work items of the set, the merges not placed and the work items that name no scenario were read by the tracker from Git, the project's setup and the record as it stood in the folder at the commit checked; whether the runner has an attempt on any of the set was read by the tracker from the record as it is now kept; the commit was checked against the folder. The released branch was read from the repository's own main; no remote's main is known to this repository. The scenarios the set's work items name, which of them are withdrawn and each scenario's words were read by the tracker from the record as it stood in the folder at the commit checked, and not from the record as it is now kept. The counts of 1 command of 1 were read by the tracker from report files written by the project's tooling. The commands, their outcomes, what was observed, any other counts, each scenario's outcome, test and note, and the observations were stated by the agent. How long the check took was stated by QA, as when it began and when it ended. Each command's time was read by the tracker from its report file where it named one that gives a time, and was otherwise stated by the agent or not given; the machine each ran on was stated by the agent. QA stated that it started from the run of the whole suite 2c0bfeda-a6bb-44d0-be92-43de501cb2ed and did not run the whole suite again; the tracker checked that that run is a run of the whole suite of the same environment and commit, neither withdrawn nor corrected, and cannot know what QA relied on. The time is when the run was reported to the tracker, stamped by its server.
+timing:
+  seconds: 0.0
+  source: stated
+  stated:
+    began: "2026-12-03T10:58:00Z"
+    ended: "2026-12-03T10:58:00Z"
+    seconds: 0.0
+suite_run: 2c0bfeda-a6bb-44d0-be92-43de501cb2ed

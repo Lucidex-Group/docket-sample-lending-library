@@ -21,7 +21,6 @@ Feature: Borrowing
   @BRW-02
   Rule: A member can reserve a book that is out on loan
 
-    @wip
     @id-borrowing-reserving-a-book-out-on-loan
     Scenario: Reserving a book that is out on loan
       Given "Dune" is out on loan
