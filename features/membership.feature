@@ -3,7 +3,6 @@ Feature: Membership
   @MEM-01
   Rule: A visitor who proves their address gets a card
 
-    @wip
     @id-membership-new-member-gets-a-card
     Scenario: A new member gets a card
       Given a visitor shows a proof of address at the desk
@@ -11,7 +10,6 @@ Feature: Membership
       Then they have a card with a new number
       And the card can be found by its number
 
-    @wip
     @id-membership-refused-without-proof-of-address
     Scenario: No card without a proof of address
       Given a visitor has no proof of address with them
