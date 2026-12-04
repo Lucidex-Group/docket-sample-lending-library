@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: cc0b8bee-b4fb-4ac6-b86a-e771e232c4e6
+work_item_id: 11960d74-915d-4c00-b420-9243b4f03b7f
+scope_revision: 5285f92b6aec7c8238541156311ec7139c1535eb
+recorded_at: "2026-12-04T11:18:59Z"
+recorded_by: fern-claude-opus-5-5
+agent_time_seconds:
+  low: 900.0
+  high: 1800.0

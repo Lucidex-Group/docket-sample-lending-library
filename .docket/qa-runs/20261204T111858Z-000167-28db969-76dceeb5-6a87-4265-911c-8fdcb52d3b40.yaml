@@ -1,0 +1,149 @@
+schema_version: 0.1.0-draft
+id: 76dceeb5-6a87-4265-911c-8fdcb52d3b40
+kind: together
+environment: stage
+branch: stage
+revision: 28db96993b7350a86d28d508e0e32830551a79f4
+baseline: main
+baseline_revision: c9e675b18963641c3d5fc0087fd8099035b1e121
+work_items:
+- id: a3b2404b-6651-4d3b-9650-e073d1a0704c
+  code: W-N7DPN
+  branch: feature/w-n7dpn-send-books-between-branches
+  merge: d211ac53c14117b8d3c06bb58530d6726ae441ae
+- id: 8c36ae05-4ff0-4fb6-b3fe-aa2e40024244
+  code: W-7FN39
+  branch: feature/w-7fn39-hold-shelf
+  merge: 28db96993b7350a86d28d508e0e32830551a79f4
+run_by: wren-claude-opus-5-5
+reported_at: "2026-12-04T11:18:58Z"
+commands:
+- command: go build ./...
+  outcome: passed
+  observed: Built with no errors.
+  timing:
+    seconds: 0.0
+    source: stated
+    stated:
+      began: "2026-12-04T11:18:58Z"
+      ended: "2026-12-04T11:18:58Z"
+      seconds: 0.0
+  machine: Mac
+- command: go vet ./...
+  outcome: passed
+  observed: No findings.
+  timing:
+    seconds: 0.0
+    source: stated
+    stated:
+      began: "2026-12-04T11:18:58Z"
+      ended: "2026-12-04T11:18:58Z"
+      seconds: 0.0
+  machine: Mac
+- command: go test -count=1 -v ./...
+  outcome: passed
+  observed: Every test passed.
+  report: reports/suite-stage.txt
+  results:
+    passed: 13
+    failed: 0
+    skipped: 0
+  results_source: report
+  timing:
+    seconds: 0.077
+    source: report
+    parts:
+    - name: example.com/lending-library/library
+      seconds: 0.077
+      outcome: passed
+    parts_are: packages
+    seconds_from: the packages' times added together
+    tests_timed: 13
+    slowest:
+    - name: TestABookIsSentAndMarkedInTransit
+      seconds: 0.0
+    - name: TestAHeldBookWaitsSevenDays
+      seconds: 0.0
+    - name: TestAPickedUpHoldBecomesALoan
+      seconds: 0.0
+    - name: TestArrivalPutsItOnTheShelf
+      seconds: 0.0
+    - name: TestBorrowingABookOnTheShelf
+      seconds: 0.0
+    - name: TestBorrowingRefusedAtTheLimit
+      seconds: 0.0
+    - name: TestCardRefusedWithoutProofOfAddress
+      seconds: 0.0
+    - name: TestNewMemberGetsACard
+      seconds: 0.0
+    - name: TestReceiptShowsTheLocalDueDate
+      seconds: 0.0
+    - name: TestReservingABookOnTheShelfIsRefused
+      seconds: 0.0
+  machine: Mac
+  output:
+    copy: 20261204T111858Z-000167-28db969-76dceeb5-6a87-4265-911c-8fdcb52d3b40.c3.report.gz
+    form: go test
+    bytes: 1185
+    compressed_bytes: 359
+    sha256: 586a1f432f348ca85ce7e8ad923d96745b218d2e35b7c2f0db69de76dfaa22c4
+regression:
+  built: 12
+  passed: 12
+  skipped: 0
+  failed: 0
+  no_test: 0
+  results:
+  - scenario_id: borrowing-a-book-on-the-shelf
+    outcome: passed
+    tests:
+    - TestBorrowingABookOnTheShelf
+  - scenario_id: borrowing-receipt-shows-the-local-due-date
+    outcome: passed
+    tests:
+    - TestReceiptShowsTheLocalDueDate
+  - scenario_id: borrowing-refused-at-the-limit
+    outcome: passed
+    tests:
+    - TestBorrowingRefusedAtTheLimit
+  - scenario_id: borrowing-reserving-a-book-out-on-loan
+    outcome: passed
+    tests:
+    - TestReservingABookOutOnLoan
+  - scenario_id: holds-held-book-waits-seven-days
+    outcome: passed
+    tests:
+    - TestAHeldBookWaitsSevenDays
+  - scenario_id: holds-picked-up-hold-becomes-a-loan
+    outcome: passed
+    tests:
+    - TestAPickedUpHoldBecomesALoan
+  - scenario_id: membership-new-member-gets-a-card
+    outcome: passed
+    tests:
+    - TestNewMemberGetsACard
+  - scenario_id: membership-refused-without-proof-of-address
+    outcome: passed
+    tests:
+    - TestCardRefusedWithoutProofOfAddress
+  - scenario_id: search-finds-a-title
+    outcome: passed
+    tests:
+    - TestSearchFindsATitle
+  - scenario_id: search-finds-an-author
+    outcome: passed
+    tests:
+    - TestSearchFindsAnAuthor
+  - scenario_id: transfers-a-book-is-sent-and-marked-in-transit
+    outcome: passed
+    tests:
+    - TestABookIsSentAndMarkedInTransit
+  - scenario_id: transfers-arrival-puts-it-on-the-shelf
+    outcome: passed
+    tests:
+    - TestArrivalPutsItOnTheShelf
+  limits: A test that names a scenario is not thereby shown to check it, and a test that has been weakened is not seen. The count says how far the run reaches; it does not prove the check is good.
+provenance: "This is a run of testing together and not a QA run: no scenario's result in it was stated by anyone. The environment's branch, the released branch and the commit the set is counted from, the work items of the set and the merges not placed were read by the tracker from Git, the project's setup and the record as it stood in the folder at the commit checked; whether the runner has an attempt on any of the set was read by the tracker from the record as it is now kept; the commit was checked against the folder. The released branch was read from the repository's own main, which holds every commit of origin/main as it was last fetched. The counts of 1 command of 3 were read by the tracker from report files written by the project's tooling. The regression count, a result for each scenario built at the commit, was made by the tracker from those report files, the feature files and the test files in the folder checked: a test is tied to the scenarios named in the comment directly above where it is declared, and a Cucumber scenario by its own tag. A test that names a scenario is not thereby shown to check it, and a test that has been weakened is not seen. The count says how far the run reaches; it does not prove the check is good. The commands, their outcomes, what was observed, any other counts and the observations were stated by the agent. Each command's time was read by the tracker from its report file where it named one that gives a time, and was otherwise stated by the agent or not given; the machine each ran on was stated by the agent. The time is when the run was reported to the tracker, stamped by its server."
+timing:
+  source: none
+  not_timed: "A run of the whole suite is timed by its commands: each gives its time, and the times are added for each machine."

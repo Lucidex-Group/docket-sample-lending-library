@@ -1,0 +1,18 @@
+schema_version: 0.1.0-draft
+id: b802c285-c7df-47d1-975d-92e1b6309a16
+work_item_id: 8c36ae05-4ff0-4fb6-b3fe-aa2e40024244
+story_id: pick-up-a-held-book
+follows: first-work
+scope_revision: 544b8aa9fdc1d927d12e3353c5e0cf7532a10e25
+outcome: completed
+started_at: "2026-12-04T11:18:54Z"
+ended_at: "2026-12-04T11:18:59Z"
+actor: kit-claude-opus-5-5
+agent_configuration:
+  name: kit
+  model: claude-opus-5-5
+observations:
+  agent_duration_seconds: 5.0
+  tokens_unavailable_reason: A made-up sample project; no tokens were counted.
+provenance: Start and end were stamped by the tracker's server. Token counts, or the reason there are none, and the model name were stated by the agent.
+coverage_notes: Human effort and waiting were not observed.

@@ -1,0 +1,16 @@
+schema_version: 0.1.0-draft
+id: 98276898-a785-4c89-8e4b-571e37e3dd1d
+work_item_id: 11960d74-915d-4c00-b420-9243b4f03b7f
+attempt_id: eb9df92b-541e-4235-be66-334af714e657
+given_at: "2026-12-04T11:19:00Z"
+given_to: fern-claude-opus-5-5
+revision: 5285f92b6aec7c8238541156311ec7139c1535eb
+documents:
+- path: features/membership.feature
+  kind: scenarios
+  role: designated
+  uncommitted: false
+- path: AGENTS.md
+  kind: agent instructions
+  role: designated
+  uncommitted: false

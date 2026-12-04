@@ -1,0 +1,81 @@
+schema_version: 0.1.0-draft
+id: 8090a47b-6698-4307-bbe6-753ffa581dc1
+kind: qa
+environment: stage
+branch: stage
+revision: 28db96993b7350a86d28d508e0e32830551a79f4
+baseline: main
+baseline_revision: c9e675b18963641c3d5fc0087fd8099035b1e121
+work_items:
+- id: a3b2404b-6651-4d3b-9650-e073d1a0704c
+  code: W-N7DPN
+  branch: feature/w-n7dpn-send-books-between-branches
+  merge: d211ac53c14117b8d3c06bb58530d6726ae441ae
+- id: 8c36ae05-4ff0-4fb6-b3fe-aa2e40024244
+  code: W-7FN39
+  branch: feature/w-7fn39-hold-shelf
+  merge: 28db96993b7350a86d28d508e0e32830551a79f4
+run_by: wren-claude-opus-5-5
+reported_at: "2026-12-04T11:18:58Z"
+commands:
+- command: go test -count=1 -v -run "^(TestABookIsSentAndMarkedInTransit|TestAHeldBookWaitsSevenDays|TestAPickedUpHoldBecomesALoan|TestArrivalPutsItOnTheShelf)$" ./library
+  outcome: passed
+  observed: Every test of the release set passed on stage.
+  report: reports/qa-0.4.0.txt
+  results:
+    passed: 4
+    failed: 0
+    skipped: 0
+  results_source: report
+  timing:
+    seconds: 0.056
+    source: report
+    parts:
+    - name: example.com/lending-library/library
+      seconds: 0.056
+      outcome: passed
+    parts_are: packages
+    seconds_from: the packages' times added together
+    tests_timed: 4
+    slowest:
+    - name: TestABookIsSentAndMarkedInTransit
+      seconds: 0.0
+    - name: TestAHeldBookWaitsSevenDays
+      seconds: 0.0
+    - name: TestAPickedUpHoldBecomesALoan
+      seconds: 0.0
+    - name: TestArrivalPutsItOnTheShelf
+      seconds: 0.0
+  machine: Mac
+  output:
+    copy: 20261204T111858Z-000168-28db969-8090a47b-6698-4307-bbe6-753ffa581dc1.c1.report.gz
+    form: go test
+    bytes: 405
+    compressed_bytes: 208
+    sha256: 64cd96997b3fa91e2e66281923638307fd11ea8af4134e48d5304db09c5cc713
+scenarios:
+- scenario_id: transfers-a-book-is-sent-and-marked-in-transit
+  outcome: verified
+  test: TestABookIsSentAndMarkedInTransit
+  text: "Scenario: A book is sent and marked in transit\nGiven \"Dune\" is on the shelf at Central\nWhen a librarian sends it to Eastside\nThen it is no longer on the Central shelf\nAnd it is shown as in transit"
+- scenario_id: transfers-arrival-puts-it-on-the-shelf
+  outcome: verified
+  test: TestArrivalPutsItOnTheShelf
+  text: "Scenario: An arriving book goes on the shelf\nGiven \"Dune\" is in transit to Eastside\nWhen Eastside scans it in\nThen it is on the Eastside shelf\nAnd it is no longer in transit"
+- scenario_id: holds-held-book-waits-seven-days
+  outcome: verified
+  test: TestAHeldBookWaitsSevenDays
+  text: "Scenario: A held book waits seven days\nGiven \"Dune\" comes back and a member reserved it\nWhen it goes on the hold shelf\nThen it is held for that member for seven days"
+- scenario_id: holds-picked-up-hold-becomes-a-loan
+  outcome: verified
+  test: TestAPickedUpHoldBecomesALoan
+  text: "Scenario: A collected hold becomes a loan\nGiven \"Dune\" is on the hold shelf for a member\nWhen that member collects it\nThen it is lent to them\nAnd no one else can collect it"
+provenance: The environment's branch, the released branch and the commit the set is counted from, the work items of the set, the merges not placed and the work items that name no scenario were read by the tracker from Git, the project's setup and the record as it stood in the folder at the commit checked; whether the runner has an attempt on any of the set was read by the tracker from the record as it is now kept; the commit was checked against the folder. The released branch was read from the repository's own main, which holds every commit of origin/main as it was last fetched. The scenarios the set's work items name, which of them are withdrawn and each scenario's words were read by the tracker from the record as it stood in the folder at the commit checked, and not from the record as it is now kept. The counts of 1 command of 1 were read by the tracker from report files written by the project's tooling. The commands, their outcomes, what was observed, any other counts, each scenario's outcome, test and note, and the observations were stated by the agent. How long the check took was stated by QA, as when it began and when it ended. Each command's time was read by the tracker from its report file where it named one that gives a time, and was otherwise stated by the agent or not given; the machine each ran on was stated by the agent. QA stated that it started from the run of the whole suite 76dceeb5-6a87-4265-911c-8fdcb52d3b40 and did not run the whole suite again; the tracker checked that that run is a run of the whole suite of the same environment and commit, neither withdrawn nor corrected, and cannot know what QA relied on. The time is when the run was reported to the tracker, stamped by its server.
+timing:
+  seconds: 0.0
+  source: stated
+  stated:
+    began: "2026-12-04T11:18:58Z"
+    ended: "2026-12-04T11:18:58Z"
+    seconds: 0.0
+suite_run: 76dceeb5-6a87-4265-911c-8fdcb52d3b40

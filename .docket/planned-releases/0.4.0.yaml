@@ -1,0 +1,26 @@
+schema_version: 0.1.0-draft
+id: 46f7690f-6134-42cf-b0a4-9d1dbdb672b2
+version: 0.4.0
+planned_by: kit-claude-opus-5-5
+planned_at: "2026-12-04T11:18:57Z"
+items:
+- id: a3b2404b-6651-4d3b-9650-e073d1a0704c
+  code: W-N7DPN
+  placed_by: kit-claude-opus-5-5
+  placed_at: "2026-12-04T11:18:57Z"
+- id: 8c36ae05-4ff0-4fb6-b3fe-aa2e40024244
+  code: W-7FN39
+  placed_by: kit-claude-opus-5-5
+  placed_at: "2026-12-04T11:18:57Z"
+changes:
+- what: put
+  item: a3b2404b-6651-4d3b-9650-e073d1a0704c
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:18:57Z"
+- what: put
+  item: 8c36ae05-4ff0-4fb6-b3fe-aa2e40024244
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:18:57Z"
+target:
+  worked_out_at: "2026-12-04T11:18:57Z"
+  unknown: Its items are all built, so nothing is left to work out a target for.
