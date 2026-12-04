@@ -3,6 +3,19 @@ id: 496feeef-d1aa-4634-9109-96edef0addf7
 version: 0.3.0
 planned_by: kit-claude-opus-5-5
 planned_at: "2026-12-03T10:58:33Z"
+items:
+- id: d2e72748-baa7-47f3-af58-033ad15d00dc
+  code: W-FGBCD
+  placed_by: wren-claude-opus-5-5
+  placed_at: "2026-12-04T11:18:47Z"
+- id: d1e2b228-11df-43c5-9694-20468fec51a1
+  code: W-JCSYF
+  placed_by: wren-claude-opus-5-5
+  placed_at: "2026-12-04T11:18:47Z"
+- id: 4eea0434-8f8f-40cf-9435-fd7c674b4a9b
+  code: W-BUF28
+  placed_by: wren-claude-opus-5-5
+  placed_at: "2026-12-04T11:18:47Z"
 changes:
 - what: put
   item: 2ba3e923-7378-41e0-954b-a4fdb07a4986
@@ -13,6 +26,18 @@ changes:
   other: 0.5.0
   by: kit-claude-opus-5-5
   at: "2026-12-04T11:18:46Z"
+- what: put
+  item: d2e72748-baa7-47f3-af58-033ad15d00dc
+  by: wren-claude-opus-5-5
+  at: "2026-12-04T11:18:47Z"
+- what: put
+  item: d1e2b228-11df-43c5-9694-20468fec51a1
+  by: wren-claude-opus-5-5
+  at: "2026-12-04T11:18:47Z"
+- what: put
+  item: 4eea0434-8f8f-40cf-9435-fd7c674b4a9b
+  by: wren-claude-opus-5-5
+  at: "2026-12-04T11:18:47Z"
 target:
-  worked_out_at: "2026-12-04T11:18:46Z"
-  unknown: Nothing is planned on it.
+  worked_out_at: "2026-12-04T11:18:47Z"
+  unknown: Its items are all built, so nothing is left to work out a target for.
