@@ -22,7 +22,6 @@ Feature: Self-service kiosk
   @KSK-02
   Rule: The kiosk can show large, high-contrast text
 
-    @wip
     @id-kiosk-large-text-stays-for-the-session
     Scenario: Large text stays for the session
       Given a member turns on large text at the kiosk
