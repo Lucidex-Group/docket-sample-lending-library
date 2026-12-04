@@ -1,0 +1,16 @@
+schema_version: 0.1.0-draft
+id: 248f1430-e53e-47b5-9ad7-affaa0178e95
+work_item_id: dab11513-fa81-4424-a56b-5687c52c77f1
+attempt_id: b21f5387-3ce3-4354-b963-ef49760f24aa
+given_at: "2026-12-04T11:19:02Z"
+given_to: moss-claude-opus-5-5
+revision: 2a0384476150ffd0ca48518f0a63998185f3ce30
+documents:
+- path: features/reports.feature
+  kind: scenarios
+  role: designated
+  uncommitted: false
+- path: AGENTS.md
+  kind: agent instructions
+  role: designated
+  uncommitted: false
