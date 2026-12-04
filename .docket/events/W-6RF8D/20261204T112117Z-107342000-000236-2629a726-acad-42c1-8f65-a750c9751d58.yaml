@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: 2629a726-acad-42c1-8f65-a750c9751d58
+item_kind: work-item
+item_id: 7657848c-bbdc-41f4-8a7d-2cac2f684e9a
+event: gate-passing
+at: "2026-12-04T11:21:17Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 0ca453358aba2878eb26bef6bbee4d3392deb58d
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"Agreed, as long as the reason is kept.\""
