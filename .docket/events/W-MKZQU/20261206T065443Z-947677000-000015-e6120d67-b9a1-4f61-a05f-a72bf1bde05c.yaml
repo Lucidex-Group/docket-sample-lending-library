@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: e6120d67-b9a1-4f61-a05f-a72bf1bde05c
+item_kind: work-item
+item_id: efc370d0-435f-4d67-9029-19ed7ef0383d
+event: brief-given
+at: "2026-12-06T06:54:43Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: 92bc4621855f03030d6a15a6fbfd92913aa0f188
