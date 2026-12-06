@@ -1,0 +1,137 @@
+schema_version: 0.1.0-draft
+id: 6dade726-b510-4a1b-b5fc-b9a50ba92f7e
+kind: together
+environment: stage
+branch: stage
+revision: 89d58a180473ef43a8b3f80d94d40e97d5bdfdb1
+baseline: main
+baseline_revision: f8366867b9185fabf7dbfcfd9bf66c01c0c5cce4
+work_items:
+- id: d2e72748-baa7-47f3-af58-033ad15d00dc
+  code: W-FGBCD
+  branch: feature/w-fgbcd-library-cards-at-the-desk
+  merge: e7162e6ba41538a541a21d4b505c5b5d721c93e2
+- id: d1e2b228-11df-43c5-9694-20468fec51a1
+  code: W-JCSYF
+  branch: feature/w-jcsyf-search-the-catalog
+  merge: 6c8b5cccc6dde9dc880da0187b8a543f565b2eb6
+- id: 4eea0434-8f8f-40cf-9435-fd7c674b4a9b
+  code: W-BUF28
+  branch: fix/w-buf28-receipts-print-the-due-date
+  merge: 89d58a180473ef43a8b3f80d94d40e97d5bdfdb1
+run_by: wren-claude-opus-5-5
+reported_at: "2026-12-04T11:18:49Z"
+built_by_runner:
+- W-BUF28
+commands:
+- command: go build ./...
+  outcome: passed
+  observed: Built with no errors.
+  timing:
+    seconds: 0.0
+    source: stated
+    stated:
+      began: "2026-12-04T11:18:48Z"
+      ended: "2026-12-04T11:18:48Z"
+      seconds: 0.0
+  machine: Mac
+- command: go vet ./...
+  outcome: passed
+  observed: No findings.
+  timing:
+    seconds: 0.0
+    source: stated
+    stated:
+      began: "2026-12-04T11:18:48Z"
+      ended: "2026-12-04T11:18:48Z"
+      seconds: 0.0
+  machine: Mac
+- command: go test -count=1 -v ./...
+  outcome: passed
+  observed: Every test passed.
+  report: reports/suite-stage.txt
+  results:
+    passed: 9
+    failed: 0
+    skipped: 0
+  results_source: report
+  timing:
+    seconds: 0.098
+    source: report
+    parts:
+    - name: example.com/lending-library/library
+      seconds: 0.098
+      outcome: passed
+    parts_are: packages
+    seconds_from: the packages' times added together
+    tests_timed: 9
+    slowest:
+    - name: TestBorrowingABookOnTheShelf
+      seconds: 0.0
+    - name: TestBorrowingRefusedAtTheLimit
+      seconds: 0.0
+    - name: TestCardRefusedWithoutProofOfAddress
+      seconds: 0.0
+    - name: TestNewMemberGetsACard
+      seconds: 0.0
+    - name: TestReceiptShowsTheLocalDueDate
+      seconds: 0.0
+    - name: TestReservingABookOnTheShelfIsRefused
+      seconds: 0.0
+    - name: TestReservingABookOutOnLoan
+      seconds: 0.0
+    - name: TestSearchFindsATitle
+      seconds: 0.0
+    - name: TestSearchFindsAnAuthor
+      seconds: 0.0
+  machine: Mac
+  output:
+    copy: 20261204T111849Z-000139-89d58a1-6dade726-b510-4a1b-b5fc-b9a50ba92f7e.c3.report.gz
+    form: go test
+    bytes: 833
+    compressed_bytes: 280
+    sha256: d5b09f26e4f3746ea348984b58d9bf3fbf4cd6ea68f6f50d54970359ed261915
+regression:
+  built: 8
+  passed: 8
+  skipped: 0
+  failed: 0
+  no_test: 0
+  results:
+  - scenario_id: borrowing-a-book-on-the-shelf
+    outcome: passed
+    tests:
+    - TestBorrowingABookOnTheShelf
+  - scenario_id: borrowing-receipt-shows-the-local-due-date
+    outcome: passed
+    tests:
+    - TestReceiptShowsTheLocalDueDate
+  - scenario_id: borrowing-refused-at-the-limit
+    outcome: passed
+    tests:
+    - TestBorrowingRefusedAtTheLimit
+  - scenario_id: borrowing-reserving-a-book-out-on-loan
+    outcome: passed
+    tests:
+    - TestReservingABookOutOnLoan
+  - scenario_id: membership-new-member-gets-a-card
+    outcome: passed
+    tests:
+    - TestNewMemberGetsACard
+  - scenario_id: membership-refused-without-proof-of-address
+    outcome: passed
+    tests:
+    - TestCardRefusedWithoutProofOfAddress
+  - scenario_id: search-finds-a-title
+    outcome: passed
+    tests:
+    - TestSearchFindsATitle
+  - scenario_id: search-finds-an-author
+    outcome: passed
+    tests:
+    - TestSearchFindsAnAuthor
+  limits: A test that names a scenario is not thereby shown to check it, and a test that has been weakened is not seen. The count says how far the run reaches; it does not prove the check is good.
+provenance: "This is a run of testing together and not a QA run: no scenario's result in it was stated by anyone. The environment's branch, the released branch and the commit the set is counted from, the work items of the set and the merges not placed were read by the tracker from Git, the project's setup and the record as it stood in the folder at the commit checked; whether the runner has an attempt on any of the set was read by the tracker from the record as it is now kept; the commit was checked against the folder. The released branch was read from the repository's own main, which holds every commit of origin/main as it was last fetched. The counts of 1 command of 3 were read by the tracker from report files written by the project's tooling. The regression count, a result for each scenario built at the commit, was made by the tracker from those report files, the feature files and the test files in the folder checked: a test is tied to the scenarios named in the comment directly above where it is declared, and a Cucumber scenario by its own tag. A test that names a scenario is not thereby shown to check it, and a test that has been weakened is not seen. The count says how far the run reaches; it does not prove the check is good. The commands, their outcomes, what was observed, any other counts and the observations were stated by the agent. Each command's time was read by the tracker from its report file where it named one that gives a time, and was otherwise stated by the agent or not given; the machine each ran on was stated by the agent. The time is when the run was reported to the tracker, stamped by its server."
+timing:
+  source: none
+  not_timed: "A run of the whole suite is timed by its commands: each gives its time, and the times are added for each machine."

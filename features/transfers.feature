@@ -3,7 +3,6 @@ Feature: Transfers between branches
   @TRF-01
   Rule: A book can be sent to another branch
 
-    @wip
     @id-transfers-a-book-is-sent-and-marked-in-transit
     Scenario: A book is sent and marked in transit
       Given "Dune" is on the shelf at Central
@@ -11,7 +10,6 @@ Feature: Transfers between branches
       Then it is no longer on the Central shelf
       And it is shown as in transit
 
-    @wip
     @id-transfers-arrival-puts-it-on-the-shelf
     Scenario: An arriving book goes on the shelf
       Given "Dune" is in transit to Eastside
