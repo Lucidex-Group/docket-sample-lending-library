@@ -1,0 +1,44 @@
+schema_version: 0.1.0-draft
+id: e6be5c13-0b40-42e8-8388-f98800a95097
+version: 0.4.0
+date: "2026-12-06"
+branch: main
+commit: aa6ae95d2c7b65491be1da0dbc93e1fde377f920
+committed_at: "2026-12-06T06:54:06Z"
+pull_request:
+  number: 23
+  url: https://git.example.com/lending-library/pull/23
+pull_request_confirmed: true
+promoted_from: stage
+promotion_confirmed: true
+tags:
+- name: v0.4.0-pr23-2026-12-06
+  found: true
+- name: v0.4.0
+  found: true
+work_items:
+- id: a3b2404b-6651-4d3b-9650-e073d1a0704c
+  code: W-N7DPN
+  branch: feature/w-n7dpn-send-books-between-branches
+  merge: d211ac53c14117b8d3c06bb58530d6726ae441ae
+  pull_request:
+    number: 19
+    url: https://git.example.com/lending-library/pull/19
+- id: 8c36ae05-4ff0-4fb6-b3fe-aa2e40024244
+  code: W-7FN39
+  branch: feature/w-7fn39-hold-shelf
+  merge: 28db96993b7350a86d28d508e0e32830551a79f4
+  pull_request:
+    number: 20
+    url: https://git.example.com/lending-library/pull/20
+qa:
+  revision: 28db96993b7350a86d28d508e0e32830551a79f4
+  run: 8090a47b-6698-4307-bbe6-753ffa581dc1
+verified: All four scenarios of the release were verified by their tests on stage, after the whole suite passed there.
+notes:
+- Books sent between branches show as in transit until they arrive.
+- A reserved book waits seven days on the hold shelf.
+accepted_by: sam-rivera
+reported_by: wren-claude-opus-5-5
+reported_at: "2026-12-06T06:54:06Z"
+provenance: "Read by the tracker from Git: that the commit is on the own line of main, the released branch, that it is a merge of two commits, and when it was made; for each work item named, the branch merged, the latest merge of it on the own line of what was promoted, after the commit the released branch was at before, and the pull request that merge's message names. That the commit is the merge that promoted stage was read from Git as well as from its title: stage holds the commit merged on its own line. Of its two tags, named from the version, the pull request's number and the date, 2 of 2 were found in this copy of the repository, on that commit; one not found may not have been made or not have been fetched, and the history reads the tags again each time it is shown. The pull request that promoted it was stated by the agent and is the one the commit's own message names on its Pull-request line. The commit QA tested was checked to be in what was released. Checked against the record: that the work items named, and the QA run, the QA report and the decision where they are named, exist. Stated by the agent and not checked: the version, the date, what was verified, the known faults, the notes and who accepted it. The time is when the release was reported to the tracker, stamped by its server."
