@@ -1,0 +1,12 @@
+schema_version: 0.1.0-draft
+id: e476d822-20ff-4f91-b168-140631a5115c
+work_item_id: efc370d0-435f-4d67-9029-19ed7ef0383d
+attempt_id: a71edaf4-72fd-419d-b529-efc713ce95f9
+given_at: "2026-12-06T06:54:39Z"
+given_to: fern-claude-opus-5-5
+revision: 35bad783cfb4301a135a566505f77cc1a5ea1fa2
+documents:
+- path: AGENTS.md
+  kind: agent instructions
+  role: designated
+  uncommitted: false
