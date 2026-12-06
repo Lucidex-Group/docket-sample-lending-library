@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: fa17de6d-afe2-4123-98de-04f985ea1868
+item_kind: work-item
+item_id: 7f42dc60-9e50-412f-abe2-499cb26bb96a
+event: brief-given
+at: "2026-12-06T06:54:36Z"
+stamp_source: server
+participant: kit-claude-opus-5-5
+revision: 4184056851d03be0f562cb6b590e7ca35e0ab359

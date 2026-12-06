@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: 8c42487e-a180-4946-b0f8-850d9be7e076
+item_kind: work-item
+item_id: 23407468-ab48-4e93-8f53-115e4939bdd5
+event: gate-passing
+at: "2026-12-04T11:21:28Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: aa2f0f41584e09e57e6eb332317bc57860af2b36
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"Agreed. Members have asked for this for years.\""

@@ -1,0 +1,19 @@
+schema_version: 0.1.0-draft
+id: 2eb0f274-74eb-45e0-ae6c-38bf56bb903c
+code: R-3WXZK
+made_by: ari-bennett
+made_by_kind: person
+filed_by: wren-claude-opus-5-5
+through: call
+made_at: "2026-12-04T11:20:19.078575Z"
+note: Said by Ari Bennett at the desk.
+state: settled
+outcome: became
+work_items:
+- W-H7FK5
+settled_by: wren-claude-opus-5-5
+settled_at: "2026-12-04T11:20:19.262Z"
+history:
+- what: settled
+  by: wren-claude-opus-5-5
+  at: "2026-12-04T11:20:19.262Z"

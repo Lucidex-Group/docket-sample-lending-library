@@ -1,0 +1,16 @@
+schema_version: 0.1.0-draft
+id: aa6c918f-2d62-400b-bf8f-d85432cb02ed
+work_item_id: 7f42dc60-9e50-412f-abe2-499cb26bb96a
+attempt_id: 06c3b387-2c62-42aa-ada0-342cbff5cb64
+given_at: "2026-12-06T06:54:35Z"
+given_to: kit-claude-opus-5-5
+revision: 4ecaa763858c0d092c7f874579395d5575b4231b
+documents:
+- path: features/search.feature
+  kind: scenarios
+  role: designated
+  uncommitted: false
+- path: AGENTS.md
+  kind: agent instructions
+  role: designated
+  uncommitted: false

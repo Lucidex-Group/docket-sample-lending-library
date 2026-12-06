@@ -1,0 +1,28 @@
+schema_version: 0.1.0-draft
+id: 4c2aca4e-c82a-4da7-827e-f4639a30f84c
+code: R-MR8DA
+made_by: casey-lindqvist
+made_by_kind: person
+filed_by: wren-claude-opus-5-5
+through: call
+made_at: "2026-12-04T11:20:19.404789Z"
+note: Reported by Casey Lindqvist by email.
+state: settled
+reports_wrong:
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:20:30.709907Z"
+outcome: became
+work_items:
+- W-FKGXY
+settled_by: kit-claude-opus-5-5
+settled_at: "2026-12-04T11:20:30.839763Z"
+history:
+- what: taken-up
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:20:30.559128Z"
+- what: report-marked
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:20:30.709907Z"
+- what: settled
+  by: kit-claude-opus-5-5
+  at: "2026-12-04T11:20:30.839763Z"

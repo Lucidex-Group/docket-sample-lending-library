@@ -2,8 +2,8 @@ schema_version: 0.1.0-draft
 adopted_at: "2026-12-03T10:52:27Z"
 adopted_with: v0.31.0
 adopted_by: wren-claude-opus-5-5
-changed_at: "2026-12-03T10:58:01Z"
-changed_with: v0.31.0
+changed_at: "2026-12-06T06:54:06Z"
+changed_with: v0.34.0
 changed_by: wren-claude-opus-5-5
 steps:
 - name: branches
@@ -55,3 +55,12 @@ git:
   rerere.enabled: "true"
 found:
 - "A new project: a README, the start of the library package on main, and no record, backlog or decisions of its own yet."
+flow_steps:
+  state: "on"
+  at: "2026-12-06T06:54:06Z"
+  by: wren-claude-opus-5-5
+test_commands:
+- name: Unit tests
+  command: go test -count=1 -v ./... > reports/unit.txt 2>&1
+  kind: unit
+  report: reports/unit.txt

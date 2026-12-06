@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: bf6858e7-f21d-41b3-97c5-225a3c8c1784
+item_kind: work-item
+item_id: a3b2404b-6651-4d3b-9650-e073d1a0704c
+event: gate-passing
+at: "2026-12-04T11:21:09Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 5dbcca44b7456e8879b7a05fb55842fe9df4fc7a
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"Yes, that is how the desk sends books now. Agreed.\""

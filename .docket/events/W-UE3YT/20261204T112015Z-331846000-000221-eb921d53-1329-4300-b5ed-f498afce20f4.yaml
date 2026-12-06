@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: eb921d53-1329-4300-b5ed-f498afce20f4
+item_kind: work-item
+item_id: 4a9fc743-1364-4241-ae18-c7630221119d
+event: status-changed
+from: draft
+to: cancelled
+at: "2026-12-04T11:20:15Z"
+stamp_source: server
+participant: fern-claude-opus-5-5
+revision: 9066496f170c56c46e81bef00452ec2733581eea
+reason: Each branch already prints its own list of new titles from the catalog.
+said_by: sam-rivera

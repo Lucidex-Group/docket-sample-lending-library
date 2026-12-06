@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: e5a341d4-3126-410b-9f4c-c2d4be92b645
+item_kind: work-item
+item_id: dab11513-fa81-4424-a56b-5687c52c77f1
+event: gate-passing
+at: "2026-12-04T11:21:12Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: 7a0810843f1780923aa072501bee6b842108a7f3
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"That is the report the managers asked for. Agreed.\""

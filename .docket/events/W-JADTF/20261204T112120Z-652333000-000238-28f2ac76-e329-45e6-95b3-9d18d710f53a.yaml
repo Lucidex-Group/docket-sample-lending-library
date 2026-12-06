@@ -1,0 +1,13 @@
+schema_version: 0.1.0-draft
+id: 28f2ac76-e329-45e6-95b3-9d18d710f53a
+item_kind: work-item
+item_id: 4713000d-6812-4ff9-b818-fa491d384c6a
+event: gate-passing
+at: "2026-12-04T11:21:20Z"
+stamp_source: server
+participant: wren-claude-opus-5-5
+revision: ef333d95e938ba0c857f5f971c1ce3d851d4cb3f
+gate: list
+decided_by: owner
+outcome: passed
+answer: "Agree the story: \"Agreed.\""

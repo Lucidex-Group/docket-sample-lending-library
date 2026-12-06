@@ -1,0 +1,16 @@
+schema_version: 0.1.0-draft
+id: 522e78a5-da65-4d66-8cc1-6290dc6b5b5b
+work_item_id: c9197fb7-a705-42f5-880f-53db48580d86
+attempt_id: cc9ee250-1dba-4a13-b2a2-5d892591a1a4
+given_at: "2026-12-04T11:19:08Z"
+given_to: fern-claude-opus-5-5
+revision: 9f52f90a8153b122bee1d0e75cec7dfc5a4a1417
+documents:
+- path: features/kiosk.feature
+  kind: scenarios
+  role: designated
+  uncommitted: false
+- path: AGENTS.md
+  kind: agent instructions
+  role: designated
+  uncommitted: false
