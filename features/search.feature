@@ -15,7 +15,6 @@ Feature: Catalog search
       When a member searches for "Herbert"
       Then both books are listed
 
-    @wip
     @id-search-ignores-accents
     Scenario: Finding an author whose name has an accent
       Given the catalog holds "Jane Eyre" by Charlotte Brontë
