@@ -1,0 +1,17 @@
+schema_version: 0.1.0-draft
+id: 1a18935e-62d7-43d8-8125-e1c2cc71b64e
+work_item_id: a3b2404b-6651-4d3b-9650-e073d1a0704c
+revision: 77519fc23ba83634004dcfce231b999e2f073bc5
+recorded_at: "2026-12-06T06:54:07Z"
+recorded_by: kit-claude-opus-5-5
+scenarios:
+- scenario_id: transfers-a-book-is-sent-and-marked-in-transit
+  feature_path: features/transfers.feature
+  text: "Scenario: A book is sent and marked in transit\nGiven \"Dune\" is on the shelf at Central\nWhen a librarian sends it to Eastside\nThen it is no longer on the Central shelf\nAnd it is shown as in transit"
+  outcome: passed
+  test_run_id: 2b6d723d-d123-4db4-ac52-e3e43ff52715
+- scenario_id: transfers-arrival-puts-it-on-the-shelf
+  feature_path: features/transfers.feature
+  text: "Scenario: An arriving book goes on the shelf\nGiven \"Dune\" is in transit to Eastside\nWhen Eastside scans it in\nThen it is on the Eastside shelf\nAnd it is no longer in transit"
+  outcome: passed
+  test_run_id: 2b6d723d-d123-4db4-ac52-e3e43ff52715

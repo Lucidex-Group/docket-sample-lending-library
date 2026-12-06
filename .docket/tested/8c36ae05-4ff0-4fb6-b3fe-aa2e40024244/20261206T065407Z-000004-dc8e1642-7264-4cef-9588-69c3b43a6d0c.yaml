@@ -1,0 +1,17 @@
+schema_version: 0.1.0-draft
+id: dc8e1642-7264-4cef-9588-69c3b43a6d0c
+work_item_id: 8c36ae05-4ff0-4fb6-b3fe-aa2e40024244
+revision: 77519fc23ba83634004dcfce231b999e2f073bc5
+recorded_at: "2026-12-06T06:54:07Z"
+recorded_by: kit-claude-opus-5-5
+scenarios:
+- scenario_id: holds-held-book-waits-seven-days
+  feature_path: features/holds.feature
+  text: "Scenario: A held book waits seven days\nGiven \"Dune\" comes back and a member reserved it\nWhen it goes on the hold shelf\nThen it is held for that member for seven days"
+  outcome: passed
+  test_run_id: 1fdfd3c0-f450-4e69-8483-33e3195aa02a
+- scenario_id: holds-picked-up-hold-becomes-a-loan
+  feature_path: features/holds.feature
+  text: "Scenario: A collected hold becomes a loan\nGiven \"Dune\" is on the hold shelf for a member\nWhen that member collects it\nThen it is lent to them\nAnd no one else can collect it"
+  outcome: passed
+  test_run_id: 1fdfd3c0-f450-4e69-8483-33e3195aa02a
