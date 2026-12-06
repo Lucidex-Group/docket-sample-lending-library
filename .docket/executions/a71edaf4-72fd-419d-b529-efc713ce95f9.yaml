@@ -1,0 +1,17 @@
+schema_version: 0.1.0-draft
+id: a71edaf4-72fd-419d-b529-efc713ce95f9
+work_item_id: efc370d0-435f-4d67-9029-19ed7ef0383d
+follows: first-work
+scope_revision: 20b2868714470beb56fdfa38e1fbce93e0a6891d
+outcome: completed
+started_at: "2026-12-06T06:54:39Z"
+ended_at: "2026-12-06T06:55:02Z"
+actor: fern-claude-opus-5-5
+agent_configuration:
+  name: fern
+  model: claude-opus-5-5
+observations:
+  agent_duration_seconds: 23.0
+  tokens_unavailable_reason: A made-up sample project; no tokens were counted.
+provenance: Start and end were stamped by the tracker's server. Token counts, or the reason there are none, and the model name were stated by the agent.
+coverage_notes: Human effort and waiting were not observed.
