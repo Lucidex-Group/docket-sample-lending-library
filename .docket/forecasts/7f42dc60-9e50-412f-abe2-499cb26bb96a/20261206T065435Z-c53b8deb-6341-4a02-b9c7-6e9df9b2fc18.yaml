@@ -1,0 +1,9 @@
+schema_version: 0.1.0-draft
+id: c53b8deb-6341-4a02-b9c7-6e9df9b2fc18
+work_item_id: 7f42dc60-9e50-412f-abe2-499cb26bb96a
+scope_revision: 4ecaa763858c0d092c7f874579395d5575b4231b
+recorded_at: "2026-12-06T06:54:35Z"
+recorded_by: kit-claude-opus-5-5
+agent_time_seconds:
+  low: 900.0
+  high: 1800.0
