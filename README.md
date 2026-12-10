@@ -4,7 +4,7 @@
 
 The screenshots in the guide's Docket tab are taken from this project. It is kept by Lucidex Group and grows with each Docket release: each one adds a stretch of the library's work that uses what that release brought. Its history only grows and is never rewritten.
 
-**Served with Docket v0.39.0.** Use that release: a later Docket may not read this record until the project has been brought up to it here.
+**Served with Docket v0.40.0.** Use that release: a later Docket may not read this record until the project has been brought up to it here.
 
 ## What it is
 
@@ -14,7 +14,7 @@ Its record holds 10 use cases, 27 stories, 42 work items in every state, 9 numbe
 
 ## Try it
 
-1. Get Docket v0.39.0 for your system from [Get Docket](https://lucidex-group.github.io/feature-promotion-flow/#a-get), check it and put it on your path, as that page says.
+1. Get Docket v0.40.0 for your system from [Get Docket](https://lucidex-group.github.io/feature-promotion-flow/#a-get), check it and put it on your path, as that page says.
 2. Clone this repository. The branch it opens on, `docket-record`, is the one Docket serves:
    ```
    git clone https://github.com/Lucidex-Group/docket-sample-lending-library
