@@ -2,7 +2,7 @@
 
 **Everything here is made up.** The library, its team, its requests, its decisions and its whole history were invented to show [Docket](https://lucidex-group.github.io/feature-promotion-flow/#a-overview) at work on a project that runs [Feature Promotion Flow](https://lucidex-group.github.io/feature-promotion-flow/). The people (Sam Rivera, Jo Marlow, Ari Bennett, Casey Lindqvist and Robin Hale) are fictitious, and their addresses are at `example.com`. The agents (wren, kit, fern and moss) are names given to the agents that did the work; each is recorded with the model it ran on. Pull requests are recorded at `git.example.com`, a host that does not exist: the merges they made are in this repository's history, and nothing on GitHub stands for them.
 
-The screenshots in the guide's Docket tab are taken from this project. It is kept by Lucidex Group and grows with each Docket release: each one adds a stretch of the library's work that uses what that release brought. Its history only grows and is never rewritten.
+The screenshots in the guide's Docket tab are taken from this project. It is kept by Lucidex Group and grows when a Docket release brings something worth showing: a stretch of the library's work that uses it. Its history only grows and is never rewritten.
 
 **Served with Docket v0.41.0.** Use that release: a later Docket may not read this record until the project has been brought up to it here.
 
