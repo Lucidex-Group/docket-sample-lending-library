@@ -8,9 +8,18 @@ through: call
 made_at: "2026-12-04T11:20:31.682478Z"
 note: Said by Jo Marlow at the branch managers' meeting.
 state: taken-up
-taken_by: fern-claude-opus-5-5
-taken_at: "2026-12-04T11:20:31.835055Z"
+taken_by: moss-claude-opus-5-5
+taken_at: "2026-12-15T15:00:04.621883Z"
 history:
 - what: taken-up
   by: fern-claude-opus-5-5
   at: "2026-12-04T11:20:31.835055Z"
+- what: given-back
+  by: moss-claude-opus-5-5
+  from: fern-claude-opus-5-5
+  said_by: sam-rivera
+  said: Fern's session has ended. Give the morning holds list back so another agent can take it up.
+  at: "2026-12-15T15:00:04.473504Z"
+- what: taken-up
+  by: moss-claude-opus-5-5
+  at: "2026-12-15T15:00:04.621883Z"
