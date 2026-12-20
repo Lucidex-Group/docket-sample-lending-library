@@ -4,7 +4,7 @@
 
 The screenshots in the guide's Docket tab are taken from this project. It is kept by Lucidex Group and grows when a Docket release brings something worth showing: a stretch of the library's work that uses it. Its history only grows and is never rewritten.
 
-**Served with Docket v0.55.1.** Use that release: a later Docket may not read this record until the project has been brought up to it here.
+**Served with Docket v0.56.0.** Use that release: a later Docket may not read this record until the project has been brought up to it here.
 
 ## What it is
 
@@ -14,7 +14,7 @@ Its record holds 10 use cases, 27 stories, 42 work items in every state, 9 numbe
 
 ## Try it
 
-1. Get Docket v0.55.1 for your system from [Get Docket](https://lucidex-group.github.io/feature-promotion-flow/#a-get), check it and put it on your path, as that page says.
+1. Get Docket v0.56.0 for your system from [Get Docket](https://lucidex-group.github.io/feature-promotion-flow/#a-get), check it and put it on your path, as that page says.
 2. Clone this repository. The branch it opens on, `docket-record`, is the one Docket serves:
    ```
    git clone https://github.com/Lucidex-Group/docket-sample-lending-library
@@ -24,7 +24,7 @@ Its record holds 10 use cases, 27 stories, 42 work items in every state, 9 numbe
    The last line makes a local branch of every branch, since Docket reads where work stands from the merges on `development`, `stage` and `main`.
 3. Serve it: `docket serve`. Open http://127.0.0.1:8602, the project's own port.
 
-**Leave the loop off.** The Loop page shows the whole process with the loop off, as it is here. Starting the loop starts agents at once, with the `claude` or `codex` program on your machine, under your own login. Docket's committing of the record is off too; turned on, it would commit and push for you.
+**Leave the loop off.** The Loop page shows the whole process with the loop off, as it is here. Starting the loop starts agents at once, with the `claude` program on your machine, under your own login. Docket's committing of the record is off too; turned on, it would commit and push for you.
 
 The Setup page will show the commit hook and Git's reuse of recorded resolutions as not in place: both belong to a clone, and a fresh clone has neither. Nothing else depends on them while you only look.
 
