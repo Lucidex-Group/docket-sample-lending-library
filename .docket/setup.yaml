@@ -2,8 +2,8 @@ schema_version: 0.1.0-draft
 adopted_at: "2026-12-03T10:52:27Z"
 adopted_with: v0.31.0
 adopted_by: wren-claude-opus-5-5
-changed_at: "2026-12-06T06:54:06Z"
-changed_with: v0.34.0
+changed_at: "2026-12-20T19:28:39Z"
+changed_with: v0.56.0
 changed_by: wren-claude-opus-5-5
 steps:
 - name: branches
@@ -64,3 +64,14 @@ test_commands:
   command: go test -count=1 -v ./... > reports/unit.txt 2>&1
   kind: unit
   report: reports/unit.txt
+analysis_commands:
+  none: The library is one Go module on the standard library alone, and it holds no secrets. Sam Rivera has not chosen tools for this yet.
+strength:
+  none: No coverage or mutation threshold is set for the library yet.
+urgent_channel:
+  none: The project has no pager. Sam Rivera reads what waits each morning at the desk.
+containments:
+  none: The library's software is not in service at any branch yet, so there is nothing to switch off.
+access_rules: Desk staff may see and change a member's record. A member sees only their own loans, holds and fines.
+product_logs:
+  none: The library's software is not in service yet and keeps no logs.
