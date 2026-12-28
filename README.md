@@ -10,7 +10,7 @@ The screenshots in the guide's Docket tab are taken from this project. It is kep
 
 A small web app for a neighborhood library: members borrow, return and reserve books, renew loans, pay or are waived fines, and use a self-service kiosk. The code is a little Go library with its tests.
 
-Its record holds 10 use cases, 27 stories, 42 work items in every state, 9 numbered decisions and 11 requests. Four releases are on `main` (v0.1.0 to v0.4.0), and two more are planned, 0.5.0 and 0.6.0. Its loop is stopped, so nothing is put to the project's owner; the Loop page shows the step where each of 32 items stands.
+Its record holds 10 use cases, 27 stories, 42 work items in every state, 9 numbered decisions and 11 requests. Four releases are on `main` (v0.1.0 to v0.4.0), and two more are planned, 0.5.0 and 0.6.0. Its loop is stopped, so nothing is put to the project's owner; the Loop page shows the step where each piece of work and each request stands.
 
 ## Try it
 
